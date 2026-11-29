@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local datasets
+data/raw/
+data/processed/
+
+# Course materials
+references/final_project_spec.pdf
+
+# Python environment and cache
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Credentials and secrets
+.streamlit/secrets.toml
+.env
+
+# Temporary logs
+*.log

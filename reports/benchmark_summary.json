@@ -1,0 +1,1657 @@
+{
+  "environment": {
+    "python_version": "3.13.15",
+    "pandas_version": "3.1.1",
+    "numpy_version": "2.5.5",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "cpu_count_logical": 14,
+    "timer": "time.perf_counter()",
+    "benchmark_seed": 20260507
+  },
+  "methodology": {
+    "warmup_runs_per_condition": 1,
+    "standard_repetitions": 5,
+    "costly_repetitions": 3,
+    "run_order_strategy": "Interleaved alternating order (even reps: Indexed first; odd reps: Baseline first).",
+    "equivalence_tolerance": {
+      "rel_tol": 1e-09,
+      "abs_tol": 1e-09
+    },
+    "all_benchmark_conditions_equivalent": true
+  },
+  "initialization_and_build": {
+    "data_ingestion_and_cleaning": {
+      "n_reps": 3,
+      "median_s": 9.557755,
+      "mean_s": 9.411333,
+      "std_s": 1.037509,
+      "iqr_s": 1.029731,
+      "min_s": 8.308392,
+      "max_s": 10.367853,
+      "samples_s": [
+        10.367853,
+        8.308392,
+        9.557755
+      ]
+    },
+    "full_scan_init": {
+      "n_reps": 5,
+      "median_s": 0.008324,
+      "mean_s": 0.008319,
+      "std_s": 0.000161,
+      "iqr_s": 0.000213,
+      "min_s": 0.008094,
+      "max_s": 0.008491,
+      "samples_s": [
+        0.008324,
+        0.008238,
+        0.008094,
+        0.008491,
+        0.008451
+      ]
+    },
+    "assortment_graph_build": {
+      "n_reps": 3,
+      "median_s": 11.033002,
+      "mean_s": 18.899135,
+      "std_s": 14.362081,
+      "iqr_s": 12.643668,
+      "min_s": 10.188533,
+      "max_s": 35.475869,
+      "samples_s": [
+        35.475869,
+        10.188533,
+        11.033002
+      ]
+    },
+    "indexed_analyzer_init": {
+      "n_reps": 5,
+      "median_s": 0.0,
+      "mean_s": 1e-06,
+      "std_s": 1e-06,
+      "iqr_s": 1e-06,
+      "min_s": 0.0,
+      "max_s": 2e-06,
+      "samples_s": [
+        2e-06,
+        1e-06,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "optional_graph_invariant_audit": {
+      "n_reps": 3,
+      "median_s": 2.918317,
+      "mean_s": 2.946889,
+      "std_s": 0.080087,
+      "iqr_s": 0.076169,
+      "min_s": 2.885006,
+      "max_s": 3.037344,
+      "samples_s": [
+        2.918317,
+        3.037344,
+        2.885006
+      ]
+    }
+  },
+  "dataset_subset_profiles": [
+    {
+      "fraction": 0.1,
+      "n_households": 250,
+      "n_transactions": 260440,
+      "catalog_products": 92353,
+      "active_products": 34752,
+      "n_edges": 137075,
+      "density_active": 0.015778,
+      "graph_build": {
+        "n_reps": 3,
+        "median_s": 0.740168,
+        "mean_s": 0.92404,
+        "std_s": 0.337746,
+        "iqr_s": 0.297852,
+        "min_s": 0.718124,
+        "max_s": 1.313828,
+        "samples_s": [
+          0.718124,
+          1.313828,
+          0.740168
+        ]
+      }
+    },
+    {
+      "fraction": 0.25,
+      "n_households": 625,
+      "n_transactions": 661530,
+      "catalog_products": 92353,
+      "active_products": 51704,
+      "n_edges": 351495,
+      "density_active": 0.010877,
+      "graph_build": {
+        "n_reps": 3,
+        "median_s": 2.6603,
+        "mean_s": 2.436969,
+        "std_s": 0.419014,
+        "iqr_s": 0.371706,
+        "min_s": 1.953598,
+        "max_s": 2.697009,
+        "samples_s": [
+          1.953598,
+          2.6603,
+          2.697009
+        ]
+      }
+    },
+    {
+      "fraction": 0.5,
+      "n_households": 1250,
+      "n_transactions": 1272144,
+      "catalog_products": 92353,
+      "active_products": 67178,
+      "n_edges": 684678,
+      "density_active": 0.008154,
+      "graph_build": {
+        "n_reps": 3,
+        "median_s": 5.034517,
+        "mean_s": 5.446962,
+        "std_s": 0.839375,
+        "iqr_s": 0.759583,
+        "min_s": 4.893601,
+        "max_s": 6.412768,
+        "samples_s": [
+          5.034517,
+          4.893601,
+          6.412768
+        ]
+      }
+    },
+    {
+      "fraction": 1.0,
+      "n_households": 2500,
+      "n_transactions": 2581266,
+      "catalog_products": 92353,
+      "active_products": 92015,
+      "n_edges": 1395171,
+      "density_active": 0.006065,
+      "graph_build": {
+        "n_reps": 3,
+        "median_s": 11.033002,
+        "mean_s": 18.899135,
+        "std_s": 14.362081,
+        "iqr_s": 12.643668,
+        "min_s": 10.188533,
+        "max_s": 35.475869,
+        "samples_s": [
+          35.475869,
+          10.188533,
+          11.033002
+        ]
+      }
+    }
+  ],
+  "experiments": {
+    "dataset_scaling": {
+      "scale_multi_cheese": [
+        {
+          "experiment_group": "dataset_scaling",
+          "condition_id": "scale_10pct_cheese_R2",
+          "dataset_fraction": 0.1,
+          "n_transactions": 260440,
+          "n_households": 250,
+          "removal_ids": [
+            833598,
+            845975
+          ],
+          "n_removed": 2,
+          "granularity": "sub_commodity",
+          "n_scenarios": 5,
+          "exposed_households": 11,
+          "unbuffered_households": 0,
+          "sum_removed_degrees": 11,
+          "substitute_output_entries": 24,
+          "equivalence_verified": true,
+          "discrepancy_count": 0,
+          "indexed": {
+            "n_reps": 5,
+            "median_s": 0.000393,
+            "mean_s": 0.000354,
+            "std_s": 8.3e-05,
+            "iqr_s": 0.00015,
+            "min_s": 0.000258,
+            "max_s": 0.000425,
+            "samples_s": [
+              0.000393,
+              0.000422,
+              0.000258,
+              0.000425,
+              0.000272
+            ]
+          },
+          "baseline": {
+            "n_reps": 5,
+            "median_s": 0.126774,
+            "mean_s": 0.12582,
+            "std_s": 0.002057,
+            "iqr_s": 0.00225,
+            "min_s": 0.12275,
+            "max_s": 0.127835,
+            "samples_s": [
+              0.12275,
+              0.127835,
+              0.126995,
+              0.126774,
+              0.124745
+            ]
+          },
+          "median_speedup_x": 322.58
+        },
+        {
+          "experiment_group": "dataset_scaling",
+          "condition_id": "scale_25pct_cheese_R2",
+          "dataset_fraction": 0.25,
+          "n_transactions": 661530,
+          "n_households": 625,
+          "removal_ids": [
+            833598,
+            845975
+          ],
+          "n_removed": 2,
+          "granularity": "sub_commodity",
+          "n_scenarios": 5,
+          "exposed_households": 25,
+          "unbuffered_households": 4,
+          "sum_removed_degrees": 26,
+          "substitute_output_entries": 45,
+          "equivalence_verified": true,
+          "discrepancy_count": 0,
+          "indexed": {
+            "n_reps": 5,
+            "median_s": 0.000748,
+            "mean_s": 0.000705,
+            "std_s": 0.000155,
+            "iqr_s": 0.000271,
+            "min_s": 0.000532,
+            "max_s": 0.000868,
+            "samples_s": [
+              0.000748,
+              0.000824,
+              0.000532,
+              0.000868,
+              0.000553
+            ]
+          },
+          "baseline": {
+            "n_reps": 5,
+            "median_s": 0.332344,
+            "mean_s": 0.33293,
+            "std_s": 0.012466,
+            "iqr_s": 0.003216,
+            "min_s": 0.315298,
+            "max_s": 0.350393,
+            "samples_s": [
+              0.332344,
+              0.315298,
+              0.350393,
+              0.3317,
+              0.334916
+            ]
+          },
+          "median_speedup_x": 444.31
+        },
+        {
+          "experiment_group": "dataset_scaling",
+          "condition_id": "scale_50pct_cheese_R2",
+          "dataset_fraction": 0.5,
+          "n_transactions": 1272144,
+          "n_households": 1250,
+          "removal_ids": [
+            833598,
+            845975
+          ],
+          "n_removed": 2,
+          "granularity": "sub_commodity",
+          "n_scenarios": 5,
+          "exposed_households": 45,
+          "unbuffered_households": 9,
+          "sum_removed_degrees": 47,
+          "substitute_output_entries": 70,
+          "equivalence_verified": true,
+          "discrepancy_count": 0,
+          "indexed": {
+            "n_reps": 5,
+            "median_s": 0.001329,
+            "mean_s": 0.001178,
+            "std_s": 0.000236,
+            "iqr_s": 0.000416,
+            "min_s": 0.000919,
+            "max_s": 0.001383,
+            "samples_s": [
+              0.001338,
+              0.001383,
+              0.000919,
+              0.001329,
+              0.000922
+            ]
+          },
+          "baseline": {
+            "n_reps": 5,
+            "median_s": 0.567468,
+            "mean_s": 0.584144,
+            "std_s": 0.039619,
+            "iqr_s": 0.023636,
+            "min_s": 0.550226,
+            "max_s": 0.650793,
+            "samples_s": [
+              0.564299,
+              0.650793,
+              0.567468,
+              0.550226,
+              0.587935
+            ]
+          },
+          "median_speedup_x": 426.99
+        },
+        {
+          "experiment_group": "dataset_scaling",
+          "condition_id": "scale_100pct_cheese_R2",
+          "dataset_fraction": 1.0,
+          "n_transactions": 2581266,
+          "n_households": 2500,
+          "removal_ids": [
+            833598,
+            845975
+          ],
+          "n_removed": 2,
+          "granularity": "sub_commodity",
+          "n_scenarios": 5,
+          "exposed_households": 88,
+          "unbuffered_households": 13,
+          "sum_removed_degrees": 94,
+          "substitute_output_entries": 161,
+          "equivalence_verified": true,
+          "discrepancy_count": 0,
+          "indexed": {
+            "n_reps": 5,
+            "median_s": 0.002281,
+            "mean_s": 0.002239,
+            "std_s": 0.000325,
+            "iqr_s": 0.000625,
+            "min_s": 0.0019,
+            "max_s": 0.00257,
+            "samples_s": [
+              0.002281,
+              0.002535,
+              0.001911,
+              0.00257,
+              0.0019
+            ]
+          },
+          "baseline": {
+            "n_reps": 5,
+            "median_s": 1.017009,
+            "mean_s": 1.01675,
+            "std_s": 0.003032,
+            "iqr_s": 0.003208,
+            "min_s": 1.012835,
+            "max_s": 1.020769,
+            "samples_s": [
+              1.020769,
+              1.014964,
+              1.018172,
+              1.012835,
+              1.017009
+            ]
+          },
+          "median_speedup_x": 445.86
+        }
+      ],
+      "scale_low_bread": [
+        {
+          "experiment_group": "dataset_scaling",
+          "condition_id": "scale_10pct_bread_R1",
+          "dataset_fraction": 0.1,
+          "n_transactions": 260440,
+          "n_households": 250,
+          "removal_ids": [
+            27479
+          ],
+          "n_removed": 1,
+          "granularity": "sub_commodity",
+          "n_scenarios": 5,
+          "exposed_households": 0,
+          "unbuffered_households": 0,
+          "sum_removed_degrees": 0,
+          "substitute_output_entries": 0,
+          "equivalence_verified": true,
+          "discrepancy_count": 0,
+          "indexed": {
+            "n_reps": 5,
+            "median_s": 4.6e-05,
+            "mean_s": 4.2e-05,
+            "std_s": 2.2e-05,
+            "iqr_s": 3.4e-05,
+            "min_s": 2e-05,
+            "max_s": 6.9e-05,
+            "samples_s": [
+              4.6e-05,
+              6.9e-05,
+              2.1e-05,
+              5.6e-05,
+              2e-05
+            ]
+          },
+          "baseline": {
+            "n_reps": 5,
+            "median_s": 0.069691,
+            "mean_s": 0.068952,
+            "std_s": 0.001797,
+            "iqr_s": 0.002124,
+            "min_s": 0.066169,
+            "max_s": 0.070441,
+            "samples_s": [
+              0.070292,
+              0.066169,
+              0.069691,
+              0.068168,
+              0.070441
+            ]
+          },
+          "median_speedup_x": 1515.02
+        },
+        {
+          "experiment_group": "dataset_scaling",
+          "condition_id": "scale_25pct_bread_R1",
+          "dataset_fraction": 0.25,
+          "n_transactions": 661530,
+          "n_households": 625,
+          "removal_ids": [
+            27479
+          ],
+          "n_removed": 1,
+          "granularity": "sub_commodity",
+          "n_scenarios": 5,
+          "exposed_households": 0,
+          "unbuffered_households": 0,
+          "sum_removed_degrees": 0,
+          "substitute_output_entries": 0,
+          "equivalence_verified": true,
+          "discrepancy_count": 0,
+          "indexed": {
+            "n_reps": 5,
+            "median_s": 5.7e-05,
+            "mean_s": 5.4e-05,
+            "std_s": 3.1e-05,
+            "iqr_s": 5.9e-05,
+            "min_s": 2.1e-05,
+            "max_s": 8.7e-05,
+            "samples_s": [
+              5.7e-05,
+              8.7e-05,
+              2.1e-05,
+              8.2e-05,
+              2.3e-05
+            ]
+          },
+          "baseline": {
+            "n_reps": 5,
+            "median_s": 0.179634,
+            "mean_s": 0.179253,
+            "std_s": 0.002686,
+            "iqr_s": 0.00147,
+            "min_s": 0.175689,
+            "max_s": 0.183089,
+            "samples_s": [
+              0.179634,
+              0.179661,
+              0.178192,
+              0.183089,
+              0.175689
+            ]
+          },
+          "median_speedup_x": 3151.47
+        },
+        {
+          "experiment_group": "dataset_scaling",
+          "condition_id": "scale_50pct_bread_R1",
+          "dataset_fraction": 0.5,
+          "n_transactions": 1272144,
+          "n_households": 1250,
+          "removal_ids": [
+            27479
+          ],
+          "n_removed": 1,
+          "granularity": "sub_commodity",
+          "n_scenarios": 5,
+          "exposed_households": 2,
+          "unbuffered_households": 0,
+          "sum_removed_degrees": 2,
+          "substitute_output_entries": 9,
+          "equivalence_verified": true,
+          "discrepancy_count": 0,
+          "indexed": {
+            "n_reps": 5,
+            "median_s": 0.00018,
+            "mean_s": 0.000173,
+            "std_s": 6.5e-05,
+            "iqr_s": 0.000124,
+            "min_s": 0.000104,
+            "max_s": 0.00024,
+            "samples_s": [
+              0.00018,
+              0.000233,
+              0.000104,
+              0.00024,
+              0.000109
+            ]
+          },
+          "baseline": {
+            "n_reps": 5,
+            "median_s": 0.439186,
+            "mean_s": 0.442216,
+            "std_s": 0.008625,
+            "iqr_s": 0.00918,
+            "min_s": 0.433533,
+            "max_s": 0.455253,
+            "samples_s": [
+              0.446142,
+              0.439186,
+              0.433533,
+              0.436963,
+              0.455253
+            ]
+          },
+          "median_speedup_x": 2439.92
+        },
+        {
+          "experiment_group": "dataset_scaling",
+          "condition_id": "scale_100pct_bread_R1",
+          "dataset_fraction": 1.0,
+          "n_transactions": 2581266,
+          "n_households": 2500,
+          "removal_ids": [
+            27479
+          ],
+          "n_removed": 1,
+          "granularity": "sub_commodity",
+          "n_scenarios": 5,
+          "exposed_households": 4,
+          "unbuffered_households": 0,
+          "sum_removed_degrees": 4,
+          "substitute_output_entries": 26,
+          "equivalence_verified": true,
+          "discrepancy_count": 0,
+          "indexed": {
+            "n_reps": 5,
+            "median_s": 0.000255,
+            "mean_s": 0.000231,
+            "std_s": 7.2e-05,
+            "iqr_s": 0.000127,
+            "min_s": 0.000154,
+            "max_s": 0.000307,
+            "samples_s": [
+              0.000255,
+              0.000283,
+              0.000154,
+              0.000307,
+              0.000156
+            ]
+          },
+          "baseline": {
+            "n_reps": 5,
+            "median_s": 0.689652,
+            "mean_s": 0.691939,
+            "std_s": 0.004838,
+            "iqr_s": 0.006805,
+            "min_s": 0.687351,
+            "max_s": 0.698584,
+            "samples_s": [
+              0.689652,
+              0.687351,
+              0.688652,
+              0.695457,
+              0.698584
+            ]
+          },
+          "median_speedup_x": 2704.52
+        }
+      ]
+    },
+    "popularity": {
+      "zero_degree": {
+        "experiment_group": "popularity_tiers",
+        "condition_id": "pop_zero_degree_30937",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          30937
+        ],
+        "n_removed": 1,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 0,
+        "unbuffered_households": 0,
+        "sum_removed_degrees": 0,
+        "substitute_output_entries": 0,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 6.6e-05,
+          "mean_s": 8.8e-05,
+          "std_s": 7.7e-05,
+          "iqr_s": 2.9e-05,
+          "min_s": 2.3e-05,
+          "max_s": 0.00022,
+          "samples_s": [
+            5.2e-05,
+            8.1e-05,
+            2.3e-05,
+            0.00022,
+            6.6e-05
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 0.496737,
+          "mean_s": 0.890953,
+          "std_s": 0.558297,
+          "iqr_s": 0.823748,
+          "min_s": 0.486768,
+          "max_s": 1.657917,
+          "samples_s": [
+            0.494797,
+            0.486768,
+            0.496737,
+            1.318545,
+            1.657917
+          ]
+        },
+        "median_speedup_x": 7526.32
+      },
+      "low_degree": {
+        "experiment_group": "popularity_tiers",
+        "condition_id": "pop_low_degree_27479",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          27479
+        ],
+        "n_removed": 1,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 4,
+        "unbuffered_households": 0,
+        "sum_removed_degrees": 4,
+        "substitute_output_entries": 26,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.000759,
+          "mean_s": 0.001173,
+          "std_s": 0.000923,
+          "iqr_s": 0.001043,
+          "min_s": 0.00044,
+          "max_s": 0.002625,
+          "samples_s": [
+            0.00044,
+            0.002625,
+            0.001543,
+            0.000759,
+            0.0005
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 1.541907,
+          "mean_s": 1.597773,
+          "std_s": 0.469471,
+          "iqr_s": 0.073765,
+          "min_s": 0.986996,
+          "max_s": 2.306188,
+          "samples_s": [
+            0.986996,
+            1.540003,
+            2.306188,
+            1.613768,
+            1.541907
+          ]
+        },
+        "median_speedup_x": 2031.5
+      },
+      "medium_degree": {
+        "experiment_group": "popularity_tiers",
+        "condition_id": "pop_medium_degree_818980",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          818980
+        ],
+        "n_removed": 1,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 69,
+        "unbuffered_households": 14,
+        "sum_removed_degrees": 69,
+        "substitute_output_entries": 145,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.005799,
+          "mean_s": 0.005179,
+          "std_s": 0.001597,
+          "iqr_s": 0.000203,
+          "min_s": 0.002348,
+          "max_s": 0.006239,
+          "samples_s": [
+            0.002348,
+            0.006239,
+            0.005799,
+            0.005653,
+            0.005857
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 2.726941,
+          "mean_s": 2.405024,
+          "std_s": 0.809479,
+          "iqr_s": 0.405352,
+          "min_s": 1.019684,
+          "max_s": 3.064036,
+          "samples_s": [
+            1.019684,
+            2.404553,
+            2.726941,
+            2.809905,
+            3.064036
+          ]
+        },
+        "median_speedup_x": 470.24
+      },
+      "high_degree": {
+        "experiment_group": "popularity_tiers",
+        "condition_id": "pop_high_degree_1082185",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          1082185
+        ],
+        "n_removed": 1,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 2069,
+        "unbuffered_households": 1815,
+        "sum_removed_degrees": 2069,
+        "substitute_output_entries": 274,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 3,
+          "median_s": 0.046846,
+          "mean_s": 0.046802,
+          "std_s": 0.00275,
+          "iqr_s": 0.002749,
+          "min_s": 0.04403,
+          "max_s": 0.049529,
+          "samples_s": [
+            0.04403,
+            0.049529,
+            0.046846
+          ]
+        },
+        "baseline": {
+          "n_reps": 3,
+          "median_s": 5.512218,
+          "mean_s": 8.72074,
+          "std_s": 7.147784,
+          "iqr_s": 6.58558,
+          "min_s": 3.739421,
+          "max_s": 16.91058,
+          "samples_s": [
+            3.739421,
+            5.512218,
+            16.91058
+          ]
+        },
+        "median_speedup_x": 117.67
+      }
+    },
+    "multi_removal": {
+      "R_1": {
+        "experiment_group": "multi_product_removal",
+        "condition_id": "multi_R_1",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          833598
+        ],
+        "n_removed": 1,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 51,
+        "unbuffered_households": 5,
+        "sum_removed_degrees": 51,
+        "substitute_output_entries": 95,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.00525,
+          "mean_s": 0.006236,
+          "std_s": 0.002175,
+          "iqr_s": 0.003323,
+          "min_s": 0.003831,
+          "max_s": 0.008736,
+          "samples_s": [
+            0.00502,
+            0.008736,
+            0.008343,
+            0.00525,
+            0.003831
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 4.404924,
+          "mean_s": 4.438553,
+          "std_s": 0.835988,
+          "iqr_s": 1.173657,
+          "min_s": 3.268756,
+          "max_s": 5.251574,
+          "samples_s": [
+            4.046925,
+            4.404924,
+            5.251574,
+            3.268756,
+            5.220583
+          ]
+        },
+        "median_speedup_x": 839.03
+      },
+      "R_2_overlap": {
+        "experiment_group": "multi_product_removal",
+        "condition_id": "multi_R_2_overlap",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          833598,
+          845975
+        ],
+        "n_removed": 2,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 88,
+        "unbuffered_households": 13,
+        "sum_removed_degrees": 94,
+        "substitute_output_entries": 161,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.006517,
+          "mean_s": 0.005715,
+          "std_s": 0.002909,
+          "iqr_s": 0.004886,
+          "min_s": 0.002166,
+          "max_s": 0.008657,
+          "samples_s": [
+            0.00806,
+            0.008657,
+            0.006517,
+            0.003174,
+            0.002166
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 4.610719,
+          "mean_s": 3.831457,
+          "std_s": 1.945434,
+          "iqr_s": 2.730189,
+          "min_s": 1.170839,
+          "max_s": 5.761373,
+          "samples_s": [
+            4.610719,
+            5.761373,
+            5.172271,
+            2.442082,
+            1.170839
+          ]
+        },
+        "median_speedup_x": 707.49
+      },
+      "R_5_overlap": {
+        "experiment_group": "multi_product_removal",
+        "condition_id": "multi_R_5_overlap",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          833598,
+          845975,
+          838867,
+          862930,
+          887220
+        ],
+        "n_removed": 5,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 180,
+        "unbuffered_households": 36,
+        "sum_removed_degrees": 203,
+        "substitute_output_entries": 578,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.006838,
+          "mean_s": 0.013222,
+          "std_s": 0.013959,
+          "iqr_s": 0.002198,
+          "min_s": 0.006079,
+          "max_s": 0.038132,
+          "samples_s": [
+            0.038132,
+            0.006838,
+            0.006432,
+            0.00863,
+            0.006079
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 1.372023,
+          "mean_s": 2.721766,
+          "std_s": 2.049458,
+          "iqr_s": 2.341862,
+          "min_s": 1.261612,
+          "max_s": 5.890477,
+          "samples_s": [
+            5.890477,
+            1.372023,
+            1.261612,
+            1.371428,
+            3.71329
+          ]
+        },
+        "median_speedup_x": 200.65
+      },
+      "R_10_overlap": {
+        "experiment_group": "multi_product_removal",
+        "condition_id": "multi_R_10_overlap",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          833598,
+          845975,
+          838867,
+          862930,
+          887220,
+          893042,
+          906183,
+          906646,
+          910207,
+          914012
+        ],
+        "n_removed": 10,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 319,
+        "unbuffered_households": 76,
+        "sum_removed_degrees": 404,
+        "substitute_output_entries": 1240,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.071414,
+          "mean_s": 0.048942,
+          "std_s": 0.033567,
+          "iqr_s": 0.058652,
+          "min_s": 0.011316,
+          "max_s": 0.076937,
+          "samples_s": [
+            0.071414,
+            0.076937,
+            0.071847,
+            0.013195,
+            0.011316
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 7.557733,
+          "mean_s": 6.421279,
+          "std_s": 2.513551,
+          "iqr_s": 2.041205,
+          "min_s": 2.276738,
+          "max_s": 8.489664,
+          "samples_s": [
+            8.489664,
+            7.911732,
+            7.557733,
+            5.870526,
+            2.276738
+          ]
+        },
+        "median_speedup_x": 105.83
+      },
+      "R_10_dispersed": {
+        "experiment_group": "multi_product_removal",
+        "condition_id": "multi_R_10_dispersed",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          201704,
+          818996,
+          819112,
+          819210,
+          819400,
+          819487,
+          819590,
+          819612,
+          819849,
+          819969
+        ],
+        "n_removed": 10,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 345,
+        "unbuffered_households": 72,
+        "sum_removed_degrees": 370,
+        "substitute_output_entries": 1574,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.059468,
+          "mean_s": 0.059339,
+          "std_s": 0.028365,
+          "iqr_s": 0.026361,
+          "min_s": 0.014351,
+          "max_s": 0.085129,
+          "samples_s": [
+            0.014351,
+            0.085129,
+            0.082053,
+            0.059468,
+            0.055692
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 7.545278,
+          "mean_s": 5.770919,
+          "std_s": 3.168978,
+          "iqr_s": 5.78604,
+          "min_s": 2.174821,
+          "max_s": 8.418432,
+          "samples_s": [
+            2.174821,
+            8.251051,
+            7.545278,
+            8.418432,
+            2.465011
+          ]
+        },
+        "median_speedup_x": 126.88
+      },
+      "R_25_mixed": {
+        "experiment_group": "multi_product_removal",
+        "condition_id": "multi_R_25_mixed",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          833598,
+          845975,
+          838867,
+          862930,
+          887220,
+          893042,
+          906183,
+          906646,
+          910207,
+          914012,
+          914868,
+          917406,
+          917732,
+          920191,
+          942935,
+          953713,
+          964329,
+          1006264,
+          1028938,
+          1036106,
+          1061402,
+          1066923,
+          1072494,
+          1077771,
+          1079501
+        ],
+        "n_removed": 25,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 588,
+        "unbuffered_households": 227,
+        "sum_removed_degrees": 942,
+        "substitute_output_entries": 2515,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 3,
+          "median_s": 0.15479,
+          "mean_s": 0.153448,
+          "std_s": 0.007604,
+          "iqr_s": 0.007515,
+          "min_s": 0.145262,
+          "max_s": 0.160291,
+          "samples_s": [
+            0.145262,
+            0.160291,
+            0.15479
+          ]
+        },
+        "baseline": {
+          "n_reps": 3,
+          "median_s": 10.244459,
+          "mean_s": 11.799049,
+          "std_s": 2.796087,
+          "iqr_s": 2.45062,
+          "min_s": 10.125725,
+          "max_s": 15.026965,
+          "samples_s": [
+            10.125725,
+            10.244459,
+            15.026965
+          ]
+        },
+        "median_speedup_x": 66.18
+      }
+    },
+    "granularity_and_scenarios": {
+      "R2_sub_commodity": {
+        "experiment_group": "multi_product_removal",
+        "condition_id": "multi_R_2_overlap",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          833598,
+          845975
+        ],
+        "n_removed": 2,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 88,
+        "unbuffered_households": 13,
+        "sum_removed_degrees": 94,
+        "substitute_output_entries": 161,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.006517,
+          "mean_s": 0.005715,
+          "std_s": 0.002909,
+          "iqr_s": 0.004886,
+          "min_s": 0.002166,
+          "max_s": 0.008657,
+          "samples_s": [
+            0.00806,
+            0.008657,
+            0.006517,
+            0.003174,
+            0.002166
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 4.610719,
+          "mean_s": 3.831457,
+          "std_s": 1.945434,
+          "iqr_s": 2.730189,
+          "min_s": 1.170839,
+          "max_s": 5.761373,
+          "samples_s": [
+            4.610719,
+            5.761373,
+            5.172271,
+            2.442082,
+            1.170839
+          ]
+        },
+        "median_speedup_x": 707.49
+      },
+      "R2_commodity": {
+        "experiment_group": "granularity_sensitivity",
+        "condition_id": "gran_R2_commodity",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          833598,
+          845975
+        ],
+        "n_removed": 2,
+        "granularity": "commodity",
+        "n_scenarios": 5,
+        "exposed_households": 88,
+        "unbuffered_households": 3,
+        "sum_removed_degrees": 94,
+        "substitute_output_entries": 790,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.020463,
+          "mean_s": 0.01579,
+          "std_s": 0.007363,
+          "iqr_s": 0.011625,
+          "min_s": 0.006467,
+          "max_s": 0.022054,
+          "samples_s": [
+            0.022054,
+            0.00917,
+            0.006467,
+            0.020795,
+            0.020463
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 3.466327,
+          "mean_s": 2.905797,
+          "std_s": 1.45924,
+          "iqr_s": 1.900134,
+          "min_s": 1.186989,
+          "max_s": 4.705297,
+          "samples_s": [
+            1.63512,
+            1.186989,
+            3.535254,
+            4.705297,
+            3.466327
+          ]
+        },
+        "median_speedup_x": 169.39
+      },
+      "R10_sub_commodity": {
+        "experiment_group": "multi_product_removal",
+        "condition_id": "multi_R_10_overlap",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          833598,
+          845975,
+          838867,
+          862930,
+          887220,
+          893042,
+          906183,
+          906646,
+          910207,
+          914012
+        ],
+        "n_removed": 10,
+        "granularity": "sub_commodity",
+        "n_scenarios": 5,
+        "exposed_households": 319,
+        "unbuffered_households": 76,
+        "sum_removed_degrees": 404,
+        "substitute_output_entries": 1240,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.071414,
+          "mean_s": 0.048942,
+          "std_s": 0.033567,
+          "iqr_s": 0.058652,
+          "min_s": 0.011316,
+          "max_s": 0.076937,
+          "samples_s": [
+            0.071414,
+            0.076937,
+            0.071847,
+            0.013195,
+            0.011316
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 7.557733,
+          "mean_s": 6.421279,
+          "std_s": 2.513551,
+          "iqr_s": 2.041205,
+          "min_s": 2.276738,
+          "max_s": 8.489664,
+          "samples_s": [
+            8.489664,
+            7.911732,
+            7.557733,
+            5.870526,
+            2.276738
+          ]
+        },
+        "median_speedup_x": 105.83
+      },
+      "R10_commodity": {
+        "experiment_group": "granularity_sensitivity",
+        "condition_id": "gran_R10_commodity",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          833598,
+          845975,
+          838867,
+          862930,
+          887220,
+          893042,
+          906183,
+          906646,
+          910207,
+          914012
+        ],
+        "n_removed": 10,
+        "granularity": "commodity",
+        "n_scenarios": 5,
+        "exposed_households": 319,
+        "unbuffered_households": 20,
+        "sum_removed_degrees": 404,
+        "substitute_output_entries": 3794,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.158495,
+          "mean_s": 0.142256,
+          "std_s": 0.032136,
+          "iqr_s": 0.011269,
+          "min_s": 0.08557,
+          "max_s": 0.161212,
+          "samples_s": [
+            0.158637,
+            0.161212,
+            0.158495,
+            0.08557,
+            0.147368
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 7.720177,
+          "mean_s": 8.153971,
+          "std_s": 1.13944,
+          "iqr_s": 0.680398,
+          "min_s": 7.375541,
+          "max_s": 10.123903,
+          "samples_s": [
+            7.375541,
+            7.434918,
+            7.720177,
+            10.123903,
+            8.115316
+          ]
+        },
+        "median_speedup_x": 48.71
+      },
+      "R2_1_scenario": {
+        "experiment_group": "scenario_count_sensitivity",
+        "condition_id": "scen_R2_1_scenario",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          833598,
+          845975
+        ],
+        "n_removed": 2,
+        "granularity": "sub_commodity",
+        "n_scenarios": 1,
+        "exposed_households": 88,
+        "unbuffered_households": 13,
+        "sum_removed_degrees": 94,
+        "substitute_output_entries": 161,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.007857,
+          "mean_s": 0.01172,
+          "std_s": 0.006025,
+          "iqr_s": 0.009915,
+          "min_s": 0.007011,
+          "max_s": 0.019371,
+          "samples_s": [
+            0.007011,
+            0.007857,
+            0.017137,
+            0.019371,
+            0.007222
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 5.799909,
+          "mean_s": 5.601367,
+          "std_s": 0.55814,
+          "iqr_s": 0.647511,
+          "min_s": 4.728559,
+          "max_s": 6.062328,
+          "samples_s": [
+            6.031775,
+            5.799909,
+            5.384264,
+            6.062328,
+            4.728559
+          ]
+        },
+        "median_speedup_x": 738.18
+      },
+      "R2_11_scenarios": {
+        "experiment_group": "scenario_count_sensitivity",
+        "condition_id": "scen_R2_11_scenarios",
+        "dataset_fraction": 1.0,
+        "n_transactions": 2581266,
+        "n_households": 2500,
+        "removal_ids": [
+          833598,
+          845975
+        ],
+        "n_removed": 2,
+        "granularity": "sub_commodity",
+        "n_scenarios": 11,
+        "exposed_households": 88,
+        "unbuffered_households": 13,
+        "sum_removed_degrees": 94,
+        "substitute_output_entries": 161,
+        "equivalence_verified": true,
+        "discrepancy_count": 0,
+        "indexed": {
+          "n_reps": 5,
+          "median_s": 0.02079,
+          "mean_s": 0.022553,
+          "std_s": 0.003976,
+          "iqr_s": 0.00056,
+          "min_s": 0.02048,
+          "max_s": 0.029649,
+          "samples_s": [
+            0.02079,
+            0.021202,
+            0.020642,
+            0.029649,
+            0.02048
+          ]
+        },
+        "baseline": {
+          "n_reps": 5,
+          "median_s": 5.483707,
+          "mean_s": 5.389396,
+          "std_s": 0.316506,
+          "iqr_s": 0.381382,
+          "min_s": 5.03717,
+          "max_s": 5.814825,
+          "samples_s": [
+            5.03717,
+            5.814825,
+            5.483707,
+            5.114947,
+            5.496329
+          ]
+        },
+        "median_speedup_x": 263.77
+      }
+    }
+  },
+  "memory_diagnostics_tracemalloc": {
+    "note": "Measured via tracemalloc in a separate untraced pass (Python heap allocations only, NOT whole-process resident memory). Process RSS via Windows GetProcessMemoryInfo reported separately.",
+    "graph_persistent_mb": 331.89,
+    "graph_build_peak_mb": 868.96,
+    "queries": {
+      "low_degree": {
+        "removal_ids": [
+          27479
+        ],
+        "indexed_result_retained_mb": 0.0112,
+        "indexed_query_peak_mb": 0.0154,
+        "baseline_result_retained_mb": 0.0186,
+        "baseline_query_peak_mb": 366.9285
+      },
+      "medium_multi_R2": {
+        "removal_ids": [
+          833598,
+          845975
+        ],
+        "indexed_result_retained_mb": 0.1429,
+        "indexed_query_peak_mb": 0.1606,
+        "baseline_result_retained_mb": 0.174,
+        "baseline_query_peak_mb": 379.9653
+      },
+      "high_degree": {
+        "removal_ids": [
+          1082185
+        ],
+        "indexed_result_retained_mb": 2.955,
+        "indexed_query_peak_mb": 3.095,
+        "baseline_result_retained_mb": 3.2524,
+        "baseline_query_peak_mb": 565.4226
+      }
+    },
+    "process_rss_mb": {
+      "start_of_script": null,
+      "after_data_ingestion": null,
+      "after_graph_build": null,
+      "end_of_script": null
+    }
+  },
+  "amortized_breakeven": {
+    "note": "Analytical projection C(n) = B + n * t using measured build/init costs and median query times. Common data_ingestion_and_cleaning cost is excluded symmetrically from both B_full and B_index.",
+    "build_cost_baseline_s": 0.008324,
+    "build_cost_indexed_s": 11.033002,
+    "workloads": {
+      "zero_degree": {
+        "t_full_median_s": 0.496737,
+        "t_index_median_s": 6.6e-05,
+        "breakeven": {
+          "breakeven_n": 23,
+          "finite": true,
+          "exact_crossover_float": 22.197,
+          "build_overhead_s": 11.0247,
+          "per_query_savings_s": 0.496671
+        }
+      },
+      "low_degree": {
+        "t_full_median_s": 1.541907,
+        "t_index_median_s": 0.000759,
+        "breakeven": {
+          "breakeven_n": 8,
+          "finite": true,
+          "exact_crossover_float": 7.154,
+          "build_overhead_s": 11.0247,
+          "per_query_savings_s": 1.541148
+        }
+      },
+      "medium_degree": {
+        "t_full_median_s": 2.726941,
+        "t_index_median_s": 0.005799,
+        "breakeven": {
+          "breakeven_n": 5,
+          "finite": true,
+          "exact_crossover_float": 4.051,
+          "build_overhead_s": 11.0247,
+          "per_query_savings_s": 2.721142
+        }
+      },
+      "high_degree": {
+        "t_full_median_s": 5.512218,
+        "t_index_median_s": 0.046846,
+        "breakeven": {
+          "breakeven_n": 3,
+          "finite": true,
+          "exact_crossover_float": 2.017,
+          "build_overhead_s": 11.0247,
+          "per_query_savings_s": 5.465372
+        }
+      },
+      "multi_R2_overlap": {
+        "t_full_median_s": 4.610719,
+        "t_index_median_s": 0.006517,
+        "breakeven": {
+          "breakeven_n": 3,
+          "finite": true,
+          "exact_crossover_float": 2.394,
+          "build_overhead_s": 11.0247,
+          "per_query_savings_s": 4.604202
+        }
+      },
+      "multi_R5_overlap": {
+        "t_full_median_s": 1.372023,
+        "t_index_median_s": 0.006838,
+        "breakeven": {
+          "breakeven_n": 9,
+          "finite": true,
+          "exact_crossover_float": 8.076,
+          "build_overhead_s": 11.0247,
+          "per_query_savings_s": 1.365185
+        }
+      },
+      "multi_R25_mixed": {
+        "t_full_median_s": 10.244459,
+        "t_index_median_s": 0.15479,
+        "breakeven": {
+          "breakeven_n": 2,
+          "finite": true,
+          "exact_crossover_float": 1.093,
+          "build_overhead_s": 11.0247,
+          "per_query_savings_s": 10.089669
+        }
+      },
+      "mixed_interactive_workload": {
+        "composition": "50% low_degree + 30% medium_degree + 15% multi_R5_overlap + 5% high_degree (analytical projection)",
+        "t_full_median_s": 2.07045,
+        "t_index_median_s": 0.005487,
+        "breakeven": {
+          "breakeven_n": 6,
+          "finite": true,
+          "exact_crossover_float": 5.339,
+          "build_overhead_s": 11.0247,
+          "per_query_savings_s": 2.064963
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1025 @@
+{
+  "inspection": {
+    "product": {
+      "file_name": "product.csv",
+      "file_size_bytes": 6429896,
+      "file_size_mb": 6.132,
+      "n_rows": 92353,
+      "n_cols": 7,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "column": "PRODUCT_ID",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 92353,
+          "min": 25671.0,
+          "max": 18316298.0
+        },
+        {
+          "column": "MANUFACTURER",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 6476,
+          "min": 1.0,
+          "max": 6477.0
+        },
+        {
+          "column": "DEPARTMENT",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 44,
+          "whitespace_only_count": 15,
+          "leading_or_trailing_ws_count": 15,
+          "sentinel_value_counts": {}
+        },
+        {
+          "column": "BRAND",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 2,
+          "whitespace_only_count": 0,
+          "leading_or_trailing_ws_count": 0,
+          "sentinel_value_counts": {}
+        },
+        {
+          "column": "COMMODITY_DESC",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 308,
+          "whitespace_only_count": 15,
+          "leading_or_trailing_ws_count": 15,
+          "sentinel_value_counts": {
+            "NO COMMODITY DESCRIPTION": 490,
+            "UNKNOWN": 52
+          }
+        },
+        {
+          "column": "SUB_COMMODITY_DESC",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 2383,
+          "whitespace_only_count": 15,
+          "leading_or_trailing_ws_count": 15,
+          "sentinel_value_counts": {
+            "NO SUBCOMMODITY DESCRIPTION": 429
+          }
+        },
+        {
+          "column": "CURR_SIZE_OF_PRODUCT",
+          "dtype": "object",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 4345,
+          "whitespace_only_count": 30607,
+          "leading_or_trailing_ws_count": 30607,
+          "sentinel_value_counts": {}
+        }
+      ]
+    },
+    "transaction_data": {
+      "file_name": "transaction_data.csv",
+      "file_size_bytes": 141742346,
+      "file_size_mb": 135.176,
+      "n_rows": 2595732,
+      "n_cols": 12,
+      "exact_duplicate_rows": 0,
+      "columns": [
+        {
+          "column": "household_key",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 2500,
+          "min": 1.0,
+          "max": 2500.0
+        },
+        {
+          "column": "BASKET_ID",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 276484,
+          "min": 26984851472.0,
+          "max": 42305362535.0
+        },
+        {
+          "column": "DAY",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 711,
+          "min": 1.0,
+          "max": 711.0
+        },
+        {
+          "column": "PRODUCT_ID",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 92339,
+          "min": 25671.0,
+          "max": 18316298.0
+        },
+        {
+          "column": "QUANTITY",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 11746,
+          "min": 0.0,
+          "max": 89638.0
+        },
+        {
+          "column": "SALES_VALUE",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 5502,
+          "min": 0.0,
+          "max": 840.0
+        },
+        {
+          "column": "STORE_ID",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 582,
+          "min": 1.0,
+          "max": 34280.0
+        },
+        {
+          "column": "RETAIL_DISC",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 2414,
+          "min": -180.0,
+          "max": 3.99
+        },
+        {
+          "column": "TRANS_TIME",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 1440,
+          "min": 0.0,
+          "max": 2359.0
+        },
+        {
+          "column": "WEEK_NO",
+          "dtype": "int64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 102,
+          "min": 1.0,
+          "max": 102.0
+        },
+        {
+          "column": "COUPON_DISC",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 415,
+          "min": -55.93,
+          "max": 0.0
+        },
+        {
+          "column": "COUPON_MATCH_DISC",
+          "dtype": "float64",
+          "null_count": 0,
+          "null_pct": 0.0,
+          "n_unique": 80,
+          "min": -7.7,
+          "max": 0.0
+        }
+      ]
+    }
+  },
+  "data_quality": {
+    "product_id_duplicates_in_catalog": 0,
+    "orphan_product_ids_in_transactions": 0,
+    "unpurchased_catalog_products": 14,
+    "unpurchased_catalog_pct": 0.02,
+    "duplicate_basket_product_rows": 0,
+    "duplicate_hh_basket_product_rows": 0,
+    "baskets_with_multiple_households": 0,
+    "baskets_with_multiple_days": 0,
+    "baskets_with_multiple_stores": 0,
+    "quantity_zero_rows": 14466,
+    "quantity_negative_rows": 0,
+    "sales_value_zero_rows": 18850,
+    "sales_value_negative_rows": 0,
+    "qty_zero_and_sales_pos_rows": 67,
+    "qty_pos_and_sales_zero_rows": 4451,
+    "qty_pos_and_sales_neg_rows": 0,
+    "retail_disc_positive_rows": 36,
+    "coupon_disc_positive_rows": 0,
+    "coupon_match_disc_positive_rows": 0,
+    "nonpositive_household_keys": 0,
+    "nonpositive_product_ids_trans": 0,
+    "nonpositive_product_ids_catalog": 0,
+    "invalid_trans_time_rows": 0,
+    "day_week_mismatch_rows_offset_formula": 0,
+    "tiny_positive_sales_lt_0_01_rows": 29,
+    "high_quantity_gt_100_rows": 23136,
+    "high_quantity_gt_100_top_commodities": {
+      "COUPON/MISC ITEMS": 23129,
+      "FUEL": 6,
+      "CORN": 1
+    },
+    "qty_zero_top_commodities": {
+      " ": 7839,
+      "SOFT DRINKS": 316,
+      "CANDY - CHECKLANE": 181,
+      "VEGETABLES - ALL OTHERS": 158,
+      "CANDY - PACKAGED": 156,
+      "ONIONS": 149,
+      "COUPON/MISC ITEMS": 139,
+      "FLUID MILK PRODUCTS": 128,
+      "TOMATOES": 118,
+      "BAG SNACKS": 114
+    },
+    "sales_zero_top_commodities": {
+      " ": 7839,
+      "BAG SNACKS": 513,
+      "COUPONS/STORE & MFG": 447,
+      "COOKIES": 406,
+      "LUNCHMEAT": 378,
+      "SOFT DRINKS": 321,
+      "ICE CREAM/MILK/SHERBTS": 295,
+      "CANDY - CHECKLANE": 234,
+      "CANDY - PACKAGED": 218,
+      "GREETING CARDS/WRAP/PARTY SPLY": 213
+    },
+    "catalog_unknown_or_blank_department": 15,
+    "catalog_unknown_or_blank_commodity": 557,
+    "catalog_unknown_or_blank_subcommodity": 444,
+    "catalog_blank_size": 30607,
+    "catalog_brand_counts": {
+      "National": 78537,
+      "Private": 13816
+    },
+    "trans_unknown_or_blank_department": 7839,
+    "trans_unknown_or_blank_commodity": 11291,
+    "trans_unknown_or_blank_subcommodity": 10049,
+    "fuel_or_coupon_misc_rows": {
+      "COUPON/MISC ITEMS": 27849,
+      "GASOLINE-REG UNLEADED": 0,
+      "FUEL_DEPARTMENT": 0,
+      "KIOSK-GAS_DEPARTMENT": 22059,
+      "MISC_TRANS_DEPARTMENT": 2351
+    },
+    "day_min": 1,
+    "day_max": 711,
+    "week_min": 1,
+    "week_max": 102,
+    "trans_time_min": 0,
+    "trans_time_max": 2359
+  },
+  "transactions": {
+    "total_rows": 2595732,
+    "unique_households": 2500,
+    "unique_products_in_transactions": 92339,
+    "unique_products_in_catalog": 92353,
+    "unique_baskets": 276484,
+    "unique_stores": 582,
+    "categories_catalog": {
+      "departments": 44,
+      "commodities": 308,
+      "sub_commodities": 2383
+    },
+    "categories_purchased": {
+      "departments": 44,
+      "commodities": 308,
+      "sub_commodities": 2383
+    },
+    "total_sales_value": 8057463.08,
+    "quantity_distribution_raw": {
+      "count": 2595732,
+      "mean": 100.4285581100052,
+      "std": 1153.4362109716426,
+      "min": 0.0,
+      "p10": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "p90": 2.0,
+      "p95": 3.0,
+      "p99": 10.0,
+      "max": 89638.0
+    },
+    "sales_value_distribution_raw": {
+      "count": 2595732,
+      "mean": 3.104119793568828,
+      "std": 4.182274119385956,
+      "min": 0.0,
+      "p10": 0.88,
+      "p25": 1.29,
+      "median": 2.0,
+      "p75": 3.49,
+      "p90": 5.82,
+      "p95": 7.99,
+      "p99": 20.0,
+      "max": 840.0
+    },
+    "quantity_distribution_positive": {
+      "count": 2581266,
+      "mean": 100.9913825231495,
+      "std": 1156.6391844912307,
+      "min": 1.0,
+      "p10": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 1.0,
+      "p90": 2.0,
+      "p95": 3.0,
+      "p99": 10.0,
+      "max": 89638.0
+    },
+    "sales_value_distribution_positive": {
+      "count": 2576882,
+      "mean": 3.12682656016069,
+      "std": 4.189077124989804,
+      "min": 5.5511150000000004e-17,
+      "p10": 0.89,
+      "p25": 1.29,
+      "median": 2.0,
+      "p75": 3.49,
+      "p90": 5.89,
+      "p95": 7.99,
+      "p99": 20.0,
+      "max": 840.0
+    },
+    "household_tx_count": {
+      "count": 2500,
+      "mean": 1038.2928,
+      "std": 999.0973536532817,
+      "min": 4.0,
+      "p10": 132.0,
+      "p25": 325.0,
+      "median": 734.0,
+      "p75": 1454.5,
+      "p90": 2357.2,
+      "p95": 3020.2499999999986,
+      "p99": 4588.44999999999,
+      "max": 6851.0
+    },
+    "household_basket_count": {
+      "count": 2500,
+      "mean": 110.5936,
+      "std": 115.66936759609275,
+      "min": 1.0,
+      "p10": 18.0,
+      "p25": 39.0,
+      "median": 79.0,
+      "p75": 142.25,
+      "p90": 229.0999999999999,
+      "p95": 321.0,
+      "p99": 553.0999999999976,
+      "max": 1300.0
+    },
+    "household_total_spend": {
+      "count": 2500,
+      "mean": 3222.985232,
+      "std": 3349.026076419394,
+      "min": 8.17,
+      "p10": 389.87800000000004,
+      "p25": 970.74,
+      "median": 2157.75,
+      "p75": 4413.320000000001,
+      "p90": 7448.2159999999985,
+      "p95": 9754.144499999986,
+      "p99": 15325.0248,
+      "max": 38319.79
+    },
+    "household_active_weeks": {
+      "count": 2500,
+      "mean": 49.5904,
+      "std": 25.5434143028237,
+      "min": 1.0,
+      "p10": 15.0,
+      "p25": 28.0,
+      "median": 50.0,
+      "p75": 71.0,
+      "p90": 84.0,
+      "p95": 90.0,
+      "p99": 97.0,
+      "max": 102.0
+    },
+    "product_tx_count": {
+      "count": 92339,
+      "mean": 28.110895721201224,
+      "std": 191.96085528781694,
+      "min": 1.0,
+      "p10": 1.0,
+      "p25": 1.0,
+      "median": 3.0,
+      "p75": 13.0,
+      "p90": 57.0,
+      "p95": 115.0,
+      "p99": 365.61999999999534,
+      "max": 29778.0
+    },
+    "product_basket_count": {
+      "count": 92339,
+      "mean": 28.110895721201224,
+      "std": 191.96085528781694,
+      "min": 1.0,
+      "p10": 1.0,
+      "p25": 1.0,
+      "median": 3.0,
+      "p75": 13.0,
+      "p90": 57.0,
+      "p95": 115.0,
+      "p99": 365.61999999999534,
+      "max": 29778.0
+    },
+    "product_total_spend": {
+      "count": 92339,
+      "mean": 87.25958782312999,
+      "std": 1722.8188670836114,
+      "min": 0.0,
+      "p10": 1.79,
+      "p25": 3.5,
+      "median": 10.89,
+      "p75": 47.13,
+      "p90": 167.88199999999998,
+      "p95": 322.8839999999997,
+      "p99": 1023.3373999999988,
+      "max": 503867.11
+    },
+    "product_concentration": {
+      "top_1pct": {
+        "n_products": 923,
+        "share_of_sales_pct": 37.74,
+        "share_of_transactions_pct": 35.15
+      },
+      "top_5pct": {
+        "n_products": 4617,
+        "share_of_sales_pct": 61.89,
+        "share_of_transactions_pct": 62.61
+      },
+      "top_10pct": {
+        "n_products": 9234,
+        "share_of_sales_pct": 75.26,
+        "share_of_transactions_pct": 77.09
+      },
+      "top_20pct": {
+        "n_products": 18468,
+        "share_of_sales_pct": 87.57,
+        "share_of_transactions_pct": 89.38
+      },
+      "top_50pct": {
+        "n_products": 46170,
+        "share_of_sales_pct": 97.59,
+        "share_of_transactions_pct": 97.69
+      }
+    },
+    "weekly_summary": {
+      "n_weeks": 102,
+      "transactions_per_week": {
+        "count": 102,
+        "mean": 25448.352941176472,
+        "std": 6557.897821298776,
+        "min": 1881.0,
+        "p10": 16786.600000000002,
+        "p25": 25808.5,
+        "median": 27202.5,
+        "p75": 28731.0,
+        "p90": 30202.9,
+        "p95": 31229.0,
+        "p99": 32247.979999999996,
+        "max": 33126.0
+      },
+      "active_households_per_week": {
+        "count": 102,
+        "mean": 1215.450980392157,
+        "std": 291.5689761794221,
+        "min": 88.0,
+        "p10": 851.9000000000001,
+        "p25": 1284.25,
+        "median": 1313.0,
+        "p75": 1337.75,
+        "p90": 1364.8,
+        "p95": 1390.75,
+        "p99": 1409.97,
+        "max": 1428.0
+      },
+      "sales_per_week": {
+        "count": 102,
+        "mean": 78994.73607843138,
+        "std": 20944.79550850992,
+        "min": 5211.16,
+        "p10": 51228.90000000001,
+        "p25": 79295.7775,
+        "median": 84936.74,
+        "p75": 89641.10500000001,
+        "p90": 93050.714,
+        "p95": 96962.5515,
+        "p99": 101339.77699999999,
+        "max": 113192.87
+      },
+      "early_weeks_1_to_10_avg_hh": 391.5,
+      "mid_weeks_20_to_90_avg_hh": 1323.3,
+      "week_1_active_hh": 88,
+      "week_102_active_hh": 1205
+    }
+  },
+  "household_behavior": {
+    "distinct_products_per_hh": {
+      "count": 2500,
+      "mean": 560.5876,
+      "std": 435.9578892952111,
+      "min": 4.0,
+      "p10": 106.0,
+      "p25": 230.75,
+      "median": 455.0,
+      "p75": 788.0,
+      "p90": 1147.1,
+      "p95": 1405.0,
+      "p99": 1973.209999999995,
+      "max": 3159.0
+    },
+    "distinct_departments_per_hh": {
+      "count": 2500,
+      "mean": 12.9712,
+      "std": 3.8464904465632306,
+      "min": 1.0,
+      "p10": 8.0,
+      "p25": 10.0,
+      "median": 13.0,
+      "p75": 16.0,
+      "p90": 18.0,
+      "p95": 19.0,
+      "p99": 21.0,
+      "max": 24.0
+    },
+    "distinct_commodities_per_hh": {
+      "count": 2500,
+      "mean": 115.476,
+      "std": 45.889141954712294,
+      "min": 3.0,
+      "p10": 52.0,
+      "p25": 83.0,
+      "median": 118.0,
+      "p75": 150.0,
+      "p90": 174.0,
+      "p95": 188.0,
+      "p99": 209.0,
+      "max": 243.0
+    },
+    "distinct_subcommodities_per_hh": {
+      "count": 2500,
+      "mean": 246.3528,
+      "std": 142.01134609998053,
+      "min": 4.0,
+      "p10": 74.0,
+      "p25": 138.0,
+      "median": 230.0,
+      "p75": 338.0,
+      "p90": 439.0999999999999,
+      "p95": 507.0499999999997,
+      "p99": 624.0,
+      "max": 904.0
+    },
+    "repeat_edges_pct_raw_tx_ge2": 26.88,
+    "repeat_edges_pct_pos_baskets_ge2": 26.85,
+    "hh_fraction_of_products_repeated": {
+      "count": 2500,
+      "mean": 0.22560150852075525,
+      "std": 0.09499597955929842,
+      "min": 0.0,
+      "p10": 0.09373172514619883,
+      "p25": 0.16070357999314835,
+      "median": 0.22853529270055406,
+      "p75": 0.29461173369932225,
+      "p90": 0.3455277449188085,
+      "p95": 0.3743812437805659,
+      "p99": 0.42253821549119047,
+      "max": 0.5528169014084507
+    },
+    "hh_top1_product_basket_share": {
+      "count": 2500,
+      "mean": 0.033884615845266634,
+      "std": 0.032820351340109,
+      "min": 0.005308880308880309,
+      "p10": 0.014058519559753182,
+      "p25": 0.018031483058950335,
+      "median": 0.025578599316721996,
+      "p75": 0.038294760277518894,
+      "p90": 0.05849659748625671,
+      "p95": 0.08109679446888741,
+      "p99": 0.15385039203221013,
+      "max": 0.6666666666666666
+    },
+    "hh_commodity_pairs_total": 285628,
+    "hh_commodity_pairs_with_2plus_products_pct": 68.83,
+    "hh_commodity_nprod_dist": {
+      "count": 285628,
+      "mean": 4.879581133502318,
+      "std": 6.617129054209455,
+      "min": 1.0,
+      "p10": 1.0,
+      "p25": 1.0,
+      "median": 3.0,
+      "p75": 6.0,
+      "p90": 11.0,
+      "p95": 17.0,
+      "p99": 33.0,
+      "max": 203.0
+    },
+    "hh_subcommodity_pairs_total": 611791,
+    "hh_subcommodity_pairs_with_2plus_products_pct": 45.33,
+    "hh_subcommodity_nprod_dist": {
+      "count": 611791,
+      "mean": 2.27834015211077,
+      "std": 2.614151302602745,
+      "min": 1.0,
+      "p10": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 3.0,
+      "p90": 5.0,
+      "p95": 7.0,
+      "p99": 13.0,
+      "max": 103.0
+    },
+    "edge_has_same_commodity_alt_pct": 93.61,
+    "edge_has_same_subcommodity_alt_pct": 76.0
+  },
+  "product_characteristics": {
+    "distinct_hh_per_product_raw": {
+      "count": 92339,
+      "mean": 15.177433153921962,
+      "std": 47.30305821602997,
+      "min": 1.0,
+      "p10": 1.0,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 10.0,
+      "p90": 37.0,
+      "p95": 69.0,
+      "p99": 192.61999999999534,
+      "max": 2069.0
+    },
+    "distinct_hh_per_product_pos": {
+      "count": 92015,
+      "mean": 15.162430038580666,
+      "std": 47.022732522524464,
+      "min": 1.0,
+      "p10": 1.0,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 10.0,
+      "p90": 37.0,
+      "p95": 69.0,
+      "p99": 192.86000000000058,
+      "max": 2069.0
+    },
+    "products_bought_by_1_hh_count": 37128,
+    "products_bought_by_1_hh_pct": 40.35,
+    "products_bought_by_le5_hh_pct": 66.54,
+    "products_bought_by_le10_hh_pct": 75.98,
+    "products_with_tx_eq1_pct": 36.45,
+    "products_per_dept_catalog": {
+      "count": 44,
+      "mean": 2098.931818181818,
+      "std": 7430.970046531775,
+      "min": 1.0,
+      "p10": 1.0,
+      "p25": 2.0,
+      "median": 15.5,
+      "p75": 508.25,
+      "p90": 2803.000000000001,
+      "p95": 3101.9500000000003,
+      "p99": 35799.44,
+      "max": 39021.0
+    },
+    "products_per_commodity_catalog": {
+      "count": 308,
+      "mean": 299.8474025974026,
+      "std": 378.70260188869923,
+      "min": 1.0,
+      "p10": 21.10000000000001,
+      "p25": 63.0,
+      "median": 177.5,
+      "p75": 386.0,
+      "p90": 683.2,
+      "p95": 968.5499999999994,
+      "p99": 1741.2000000000003,
+      "max": 2785.0
+    },
+    "products_per_subcommodity_catalog": {
+      "count": 2383,
+      "mean": 38.75493075954679,
+      "std": 68.50251081575006,
+      "min": 1.0,
+      "p10": 1.0,
+      "p25": 4.0,
+      "median": 15.0,
+      "p75": 44.0,
+      "p90": 99.0,
+      "p95": 152.9000000000001,
+      "p99": 343.8999999999992,
+      "max": 1005.0
+    },
+    "singleton_commodities_catalog": 6,
+    "singleton_subcommodities_catalog": 241,
+    "singleton_commodities_purchased": 6,
+    "singleton_subcommodities_purchased": 236,
+    "median_product_sales_pos": 10.98,
+    "low_sales_products_count": 46053,
+    "low_sales_products_with_repeat_hh_count": 4433,
+    "low_sales_products_with_repeat_hh_pct": 9.63,
+    "low_sales_products_with_hh_5plus_baskets_count": 201,
+    "top_10_departments": [
+      {
+        "DEPARTMENT": "GROCERY",
+        "transactions": 1646076,
+        "unique_products": 39019,
+        "sales_value": 4093814.14
+      },
+      {
+        "DEPARTMENT": "DRUG GM",
+        "transactions": 277232,
+        "unique_products": 31523,
+        "sales_value": 1055358.03
+      },
+      {
+        "DEPARTMENT": "PRODUCE",
+        "transactions": 257290,
+        "unique_products": 3117,
+        "sales_value": 557452.11
+      },
+      {
+        "DEPARTMENT": "MEAT-PCKGD",
+        "transactions": 111957,
+        "unique_products": 2427,
+        "sales_value": 412436.77
+      },
+      {
+        "DEPARTMENT": "MEAT",
+        "transactions": 88416,
+        "unique_products": 2544,
+        "sales_value": 548786.81
+      },
+      {
+        "DEPARTMENT": "DELI",
+        "transactions": 62787,
+        "unique_products": 2354,
+        "sales_value": 260866.51
+      },
+      {
+        "DEPARTMENT": "PASTRY",
+        "transactions": 38179,
+        "unique_products": 2149,
+        "sales_value": 121739.86
+      },
+      {
+        "DEPARTMENT": "NUTRITION",
+        "transactions": 32164,
+        "unique_products": 2913,
+        "sales_value": 97669.04000000001
+      },
+      {
+        "DEPARTMENT": "KIOSK-GAS",
+        "transactions": 22059,
+        "unique_products": 16,
+        "sales_value": 544222.28
+      },
+      {
+        "DEPARTMENT": "SEAFOOD-PCKGD",
+        "transactions": 11216,
+        "unique_products": 563,
+        "sales_value": 63093.62
+      }
+    ]
+  },
+  "bipartite_graph": {
+    "raw": {
+      "n_households": 2500,
+      "n_products_purchased": 92339,
+      "n_edges": 1401469,
+      "density": 0.006071,
+      "sparsity_pct": 99.3929,
+      "edges_where_tx_ne_basket": 0,
+      "tx_to_edge_compression_ratio": 1.852,
+      "edge_weight_tx_count": {
+        "count": 1401469,
+        "mean": 1.8521508502863782,
+        "std": 3.1807856654817925,
+        "min": 1.0,
+        "p10": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 2.0,
+        "p90": 3.0,
+        "p95": 5.0,
+        "p99": 14.0,
+        "max": 246.0
+      },
+      "edge_weight_basket_count": {
+        "count": 1401469,
+        "mean": 1.8521508502863782,
+        "std": 3.1807856654817925,
+        "min": 1.0,
+        "p10": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 2.0,
+        "p90": 3.0,
+        "p95": 5.0,
+        "p99": 14.0,
+        "max": 246.0
+      }
+    },
+    "positive_quantity_cleaned": {
+      "n_transactions": 2581266,
+      "n_households": 2500,
+      "n_products_purchased": 92015,
+      "n_products_catalog": 92353,
+      "n_edges": 1395171,
+      "density_purchased_products": 0.006065,
+      "density_full_catalog": 0.006043,
+      "sparsity_purchased_pct": 99.3935,
+      "edges_where_tx_ne_basket": 0,
+      "tx_to_edge_compression_ratio": 1.85,
+      "edge_weight_basket_count": {
+        "count": 1395171,
+        "mean": 1.850143100738189,
+        "std": 3.1777571309901815,
+        "min": 1.0,
+        "p10": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 2.0,
+        "p90": 3.0,
+        "p95": 5.0,
+        "p99": 13.0,
+        "max": 246.0
+      },
+      "edge_weight_tx_count": {
+        "count": 1395171,
+        "mean": 1.850143100738189,
+        "std": 3.1777571309901815,
+        "min": 1.0,
+        "p10": 1.0,
+        "p25": 1.0,
+        "median": 1.0,
+        "p75": 2.0,
+        "p90": 3.0,
+        "p95": 5.0,
+        "p99": 13.0,
+        "max": 246.0
+      },
+      "edge_weight_buckets": {
+        "w_eq_1": 1020623,
+        "w_eq_1_pct": 73.15,
+        "w_2_to_4": 292597,
+        "w_2_to_4_pct": 20.97,
+        "w_5_to_9": 56476,
+        "w_5_to_9_pct": 4.05,
+        "w_10_plus": 25475,
+        "w_10_plus_pct": 1.83
+      },
+      "household_degree": {
+        "count": 2500,
+        "mean": 558.0684,
+        "std": 434.33570371643304,
+        "min": 4.0,
+        "p10": 106.0,
+        "p25": 230.0,
+        "median": 453.0,
+        "p75": 784.0,
+        "p90": 1142.1,
+        "p95": 1402.0999999999995,
+        "p99": 1968.209999999995,
+        "max": 3144.0
+      },
+      "product_degree": {
+        "count": 92015,
+        "mean": 15.162430038580666,
+        "std": 47.022732522524464,
+        "min": 1.0,
+        "p10": 1.0,
+        "p25": 1.0,
+        "median": 2.0,
+        "p75": 10.0,
+        "p90": 37.0,
+        "p95": 69.0,
+        "p99": 192.86000000000058,
+        "max": 2069.0
+      },
+      "avg_tx_to_avg_prod_degree_ratio": 170240.9
+    },
+    "exposure_by_sales_decile": [
+      {
+        "sales_decile": 1,
+        "n_products": 9230,
+        "min_sales": 0.0,
+        "max_sales": 1.85,
+        "mean_hh": 1.09,
+        "median_hh": 1.0,
+        "max_hh": 174,
+        "mean_baskets": 1.14
+      },
+      {
+        "sales_decile": 2,
+        "n_products": 10595,
+        "min_sales": 1.86,
+        "max_sales": 2.99,
+        "mean_hh": 1.17,
+        "median_hh": 1.0,
+        "max_hh": 9,
+        "mean_baskets": 1.22
+      },
+      {
+        "sales_decile": 3,
+        "n_products": 7784,
+        "min_sales": 3.0,
+        "max_sales": 4.47,
+        "mean_hh": 1.39,
+        "median_hh": 1.0,
+        "max_hh": 15,
+        "mean_baskets": 1.52
+      },
+      {
+        "sales_decile": 4,
+        "n_products": 9361,
+        "min_sales": 4.47,
+        "max_sales": 6.98,
+        "mean_hh": 1.71,
+        "median_hh": 1.0,
+        "max_hh": 22,
+        "mean_baskets": 1.91
+      },
+      {
+        "sales_decile": 5,
+        "n_products": 9083,
+        "min_sales": 6.99,
+        "max_sales": 10.98,
+        "mean_hh": 2.32,
+        "median_hh": 2.0,
+        "max_hh": 33,
+        "mean_baskets": 2.67
+      },
+      {
+        "sales_decile": 6,
+        "n_products": 9159,
+        "min_sales": 10.99,
+        "max_sales": 18.68,
+        "mean_hh": 3.78,
+        "median_hh": 3.0,
+        "max_hh": 40,
+        "mean_baskets": 4.45
+      },
+      {
+        "sales_decile": 7,
+        "n_products": 9199,
+        "min_sales": 18.69,
+        "max_sales": 33.84,
+        "mean_hh": 6.3,
+        "median_hh": 5.0,
+        "max_hh": 72,
+        "mean_baskets": 7.85
+      },
+      {
+        "sales_decile": 8,
+        "n_products": 9201,
+        "min_sales": 33.85,
+        "max_sales": 68.13,
+        "mean_hh": 12.29,
+        "median_hh": 10.0,
+        "max_hh": 136,
+        "mean_baskets": 16.43
+      },
+      {
+        "sales_decile": 9,
+        "n_products": 9201,
+        "min_sales": 68.17,
+        "max_sales": 168.74,
+        "mean_hh": 26.53,
+        "median_hh": 22.0,
+        "max_hh": 247,
+        "mean_baskets": 39.7
+      },
+      {
+        "sales_decile": 10,
+        "n_products": 9202,
+        "min_sales": 168.75,
+        "max_sales": 503867.11,
+        "mean_hh": 95.09,
+        "median_hh": 64.0,
+        "max_hh": 2069,
+        "mean_baskets": 203.7
+      }
+    ]
+  }
+}

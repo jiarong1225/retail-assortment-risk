@@ -1,0 +1,296 @@
+{
+  "environment": {
+    "python_version": "3.13.15",
+    "pandas_version": "3.1.1",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "note": "Preliminary Stage 5 real-dataset validation of independent FullScanAnalyzer. Formal comparative benchmarking against IndexedAssortmentAnalyzer is deferred to Stage 7.",
+  "analyzer_init_seconds": 0.0051,
+  "all_independent_checks_passed": true,
+  "queries": {
+    "low_frequency_single": {
+      "product_ids": [
+        27479
+      ],
+      "products_metadata": [
+        {
+          "product_id": 27479,
+          "department": "GROCERY",
+          "commodity": "BAKED BREAD/BUNS/ROLLS",
+          "sub_commodity": "MAINSTREAM WHITE BREAD"
+        }
+      ],
+      "selection_criterion": "Smallest PRODUCT_ID with 3 <= households <= 5, >=1 repeat buyer (w >= 2), and valid composite sub_commodity key.",
+      "granularity": "sub_commodity",
+      "preliminary_query_seconds": 1.547,
+      "exposed_household_count": 4,
+      "exposed_household_rate": 0.0016,
+      "unbuffered_household_count": 0,
+      "total_removed_incidences": 9,
+      "total_removed_sales": 7.83,
+      "aggregate_households_at_risk": {
+        "Conservative (No Substitution)": 4.0,
+        "Partial Substitution (gamma=0.25)": 3.1071,
+        "Partial Substitution (gamma=0.50)": 2.2143,
+        "Partial Substitution (gamma=0.75)": 1.3214,
+        "Binary Optimistic (Any Historical Alternative)": 0.0
+      },
+      "aggregate_incidences_at_risk": {
+        "Conservative (No Substitution)": 9.0,
+        "Partial Substitution (gamma=0.25)": 7.1071,
+        "Partial Substitution (gamma=0.50)": 5.2143,
+        "Partial Substitution (gamma=0.75)": 3.3214,
+        "Binary Optimistic (Any Historical Alternative)": 0.0
+      },
+      "aggregate_sales_at_risk": {
+        "Conservative (No Substitution)": 7.83,
+        "Partial Substitution (gamma=0.25)": 6.18,
+        "Partial Substitution (gamma=0.50)": 4.53,
+        "Partial Substitution (gamma=0.75)": 2.89,
+        "Binary Optimistic (Any Historical Alternative)": 0.0
+      },
+      "uncertainty_spread": {
+        "households": 4.0,
+        "incidences": 9.0,
+        "sales": 7.83
+      },
+      "monotonicity_verified": true,
+      "independent_pandas_cross_check": {
+        "exposed_households_match": true,
+        "removed_incidences_match": true,
+        "removed_sales_match": true,
+        "sales_abs_diff": 0.0
+      }
+    },
+    "high_frequency_single": {
+      "product_ids": [
+        1082185
+      ],
+      "products_metadata": [
+        {
+          "product_id": 1082185,
+          "department": "PRODUCE",
+          "commodity": "TROPICAL FRUIT",
+          "sub_commodity": "BANANAS"
+        }
+      ],
+      "selection_criterion": "Active PRODUCT_ID with highest distinct purchasing household count (ties broken by smallest PRODUCT_ID).",
+      "granularity": "sub_commodity",
+      "preliminary_query_seconds": 15.331,
+      "exposed_household_count": 2069,
+      "exposed_household_rate": 0.8276,
+      "unbuffered_household_count": 1815,
+      "total_removed_incidences": 29757,
+      "total_removed_sales": 29481.43,
+      "aggregate_households_at_risk": {
+        "Conservative (No Substitution)": 2069.0,
+        "Partial Substitution (gamma=0.25)": 2057.7746,
+        "Partial Substitution (gamma=0.50)": 2046.5492,
+        "Partial Substitution (gamma=0.75)": 2035.3239,
+        "Binary Optimistic (Any Historical Alternative)": 1815.0
+      },
+      "aggregate_incidences_at_risk": {
+        "Conservative (No Substitution)": 29757.0,
+        "Partial Substitution (gamma=0.25)": 29667.184,
+        "Partial Substitution (gamma=0.50)": 29577.3681,
+        "Partial Substitution (gamma=0.75)": 29487.5521,
+        "Binary Optimistic (Any Historical Alternative)": 24234.0
+      },
+      "aggregate_sales_at_risk": {
+        "Conservative (No Substitution)": 29481.43,
+        "Partial Substitution (gamma=0.25)": 29387.11,
+        "Partial Substitution (gamma=0.50)": 29292.8,
+        "Partial Substitution (gamma=0.75)": 29198.48,
+        "Binary Optimistic (Any Historical Alternative)": 23599.78
+      },
+      "uncertainty_spread": {
+        "households": 254.0,
+        "incidences": 5523.0,
+        "sales": 5881.65
+      },
+      "monotonicity_verified": true,
+      "independent_pandas_cross_check": {
+        "exposed_households_match": true,
+        "removed_incidences_match": true,
+        "removed_sales_match": true,
+        "sales_abs_diff": 0.0
+      }
+    },
+    "zero_degree_single": {
+      "product_ids": [
+        30937
+      ],
+      "products_metadata": [
+        {
+          "product_id": 30937,
+          "department": "DRUG GM",
+          "commodity": "CANDY - PACKAGED",
+          "sub_commodity": "CANDY BARS (MULTI PACK)"
+        }
+      ],
+      "selection_criterion": "Smallest catalog PRODUCT_ID with zero cleaned purchases.",
+      "granularity": "sub_commodity",
+      "preliminary_query_seconds": 1.607,
+      "exposed_household_count": 0,
+      "exposed_household_rate": 0.0,
+      "unbuffered_household_count": 0,
+      "total_removed_incidences": 0,
+      "total_removed_sales": 0,
+      "aggregate_households_at_risk": {
+        "Conservative (No Substitution)": 0.0,
+        "Partial Substitution (gamma=0.25)": 0.0,
+        "Partial Substitution (gamma=0.50)": 0.0,
+        "Partial Substitution (gamma=0.75)": 0.0,
+        "Binary Optimistic (Any Historical Alternative)": 0.0
+      },
+      "aggregate_incidences_at_risk": {
+        "Conservative (No Substitution)": 0.0,
+        "Partial Substitution (gamma=0.25)": 0.0,
+        "Partial Substitution (gamma=0.50)": 0.0,
+        "Partial Substitution (gamma=0.75)": 0.0,
+        "Binary Optimistic (Any Historical Alternative)": 0.0
+      },
+      "aggregate_sales_at_risk": {
+        "Conservative (No Substitution)": 0.0,
+        "Partial Substitution (gamma=0.25)": 0.0,
+        "Partial Substitution (gamma=0.50)": 0.0,
+        "Partial Substitution (gamma=0.75)": 0.0,
+        "Binary Optimistic (Any Historical Alternative)": 0.0
+      },
+      "uncertainty_spread": {
+        "households": 0.0,
+        "incidences": 0.0,
+        "sales": 0.0
+      },
+      "monotonicity_verified": true,
+      "independent_pandas_cross_check": {
+        "exposed_households_match": true,
+        "removed_incidences_match": true,
+        "removed_sales_match": true,
+        "sales_abs_diff": 0.0
+      }
+    },
+    "multi_product_overlap_sub_commodity": {
+      "product_ids": [
+        833598,
+        845975
+      ],
+      "products_metadata": [
+        {
+          "product_id": 833598,
+          "department": "DELI",
+          "commodity": "CHEESES",
+          "sub_commodity": "CHEESE: PROCESSED BULK"
+        },
+        {
+          "product_id": 845975,
+          "department": "DELI",
+          "commodity": "CHEESES",
+          "sub_commodity": "CHEESE: PROCESSED BULK"
+        }
+      ],
+      "selection_criterion": "First lexicographic composite sub_commodity with >=2 moderate-reach SKUs (25-60 households each) sharing >=5 overlapping households (observed overlap: 6).",
+      "granularity": "sub_commodity",
+      "preliminary_query_seconds": 3.555,
+      "exposed_household_count": 88,
+      "exposed_household_rate": 0.0352,
+      "unbuffered_household_count": 13,
+      "total_removed_incidences": 292,
+      "total_removed_sales": 1142.82,
+      "aggregate_households_at_risk": {
+        "Conservative (No Substitution)": 88.0,
+        "Partial Substitution (gamma=0.25)": 75.1446,
+        "Partial Substitution (gamma=0.50)": 62.2891,
+        "Partial Substitution (gamma=0.75)": 49.4337,
+        "Binary Optimistic (Any Historical Alternative)": 13.0
+      },
+      "aggregate_incidences_at_risk": {
+        "Conservative (No Substitution)": 292.0,
+        "Partial Substitution (gamma=0.25)": 252.4795,
+        "Partial Substitution (gamma=0.50)": 212.959,
+        "Partial Substitution (gamma=0.75)": 173.4385,
+        "Binary Optimistic (Any Historical Alternative)": 26.0
+      },
+      "aggregate_sales_at_risk": {
+        "Conservative (No Substitution)": 1142.82,
+        "Partial Substitution (gamma=0.25)": 989.79,
+        "Partial Substitution (gamma=0.50)": 836.75,
+        "Partial Substitution (gamma=0.75)": 683.72,
+        "Binary Optimistic (Any Historical Alternative)": 79.1
+      },
+      "uncertainty_spread": {
+        "households": 75.0,
+        "incidences": 266.0,
+        "sales": 1063.72
+      },
+      "monotonicity_verified": true,
+      "independent_pandas_cross_check": {
+        "exposed_households_match": true,
+        "removed_incidences_match": true,
+        "removed_sales_match": true,
+        "sales_abs_diff": 0.0
+      }
+    },
+    "multi_product_overlap_commodity": {
+      "product_ids": [
+        833598,
+        845975
+      ],
+      "products_metadata": [
+        {
+          "product_id": 833598,
+          "department": "DELI",
+          "commodity": "CHEESES",
+          "sub_commodity": "CHEESE: PROCESSED BULK"
+        },
+        {
+          "product_id": 845975,
+          "department": "DELI",
+          "commodity": "CHEESES",
+          "sub_commodity": "CHEESE: PROCESSED BULK"
+        }
+      ],
+      "selection_criterion": "Same overlapping multi-product removal set evaluated at broader composite commodity granularity for sensitivity comparison.",
+      "granularity": "commodity",
+      "preliminary_query_seconds": 3.069,
+      "exposed_household_count": 88,
+      "exposed_household_rate": 0.0352,
+      "unbuffered_household_count": 3,
+      "total_removed_incidences": 292,
+      "total_removed_sales": 1142.82,
+      "aggregate_households_at_risk": {
+        "Conservative (No Substitution)": 88.0,
+        "Partial Substitution (gamma=0.25)": 70.489,
+        "Partial Substitution (gamma=0.50)": 52.978,
+        "Partial Substitution (gamma=0.75)": 35.467,
+        "Binary Optimistic (Any Historical Alternative)": 3.0
+      },
+      "aggregate_incidences_at_risk": {
+        "Conservative (No Substitution)": 292.0,
+        "Partial Substitution (gamma=0.25)": 238.4358,
+        "Partial Substitution (gamma=0.50)": 184.8717,
+        "Partial Substitution (gamma=0.75)": 131.3075,
+        "Binary Optimistic (Any Historical Alternative)": 3.0
+      },
+      "aggregate_sales_at_risk": {
+        "Conservative (No Substitution)": 1142.82,
+        "Partial Substitution (gamma=0.25)": 936.74,
+        "Partial Substitution (gamma=0.50)": 730.65,
+        "Partial Substitution (gamma=0.75)": 524.57,
+        "Binary Optimistic (Any Historical Alternative)": 8.92
+      },
+      "uncertainty_spread": {
+        "households": 85.0,
+        "incidences": 289.0,
+        "sales": 1133.9
+      },
+      "monotonicity_verified": true,
+      "independent_pandas_cross_check": {
+        "exposed_households_match": true,
+        "removed_incidences_match": true,
+        "removed_sales_match": true,
+        "sales_abs_diff": 0.0
+      }
+    }
+  }
+}

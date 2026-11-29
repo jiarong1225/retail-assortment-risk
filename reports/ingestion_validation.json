@@ -1,0 +1,131 @@
+{
+  "product_csv_size_bytes": 6429896,
+  "transaction_csv_size_bytes": 141742346,
+  "pandas_version": "3.1.1",
+  "ingestion_report": {
+    "raw_transaction_rows": 2595732,
+    "cleaned_transaction_rows": 2581266,
+    "dropped_invalid_id_rows": 0,
+    "dropped_invalid_numeric_rows": 0,
+    "dropped_orphan_product_rows": 0,
+    "dropped_nonpositive_quantity_rows": 14466,
+    "dropped_negative_sales_rows": 0,
+    "raw_valid_sales_value": 8057463.08,
+    "retained_sales_value": 8057443.8,
+    "excluded_sales_value": 19.280000000000015,
+    "unique_households": 2500,
+    "unique_baskets": 275889,
+    "catalog_product_count": 92353,
+    "active_product_count": 92015,
+    "zero_degree_product_count": 338,
+    "retained_zero_dollar_rows": 4451,
+    "catalog_missing_department_count": 15,
+    "catalog_missing_commodity_count": 557,
+    "catalog_missing_sub_commodity_count": 444,
+    "catalog_valid_sub_commodity_keys": 3842,
+    "catalog_valid_commodity_keys": 351,
+    "catalog_missing_sub_commodity_key_count": 557,
+    "catalog_missing_commodity_key_count": 557,
+    "exact_duplicate_raw_rows": 0,
+    "duplicate_basket_product_rows": 0,
+    "multi_household_baskets": 0,
+    "orphan_product_id_count": 0,
+    "strict_referential_integrity": true,
+    "total_invalid_rows": 0,
+    "total_rule_excluded_rows": 14466,
+    "total_excluded_rows": 14466
+  },
+  "reference_value_comparison": {
+    "raw_transaction_rows": {
+      "expected_reference": 2595732,
+      "actual_stage3": 2595732,
+      "difference": 0,
+      "exact_match": true
+    },
+    "cleaned_transaction_rows": {
+      "expected_reference": 2581266,
+      "actual_stage3": 2581266,
+      "difference": 0,
+      "exact_match": true
+    },
+    "unique_households": {
+      "expected_reference": 2500,
+      "actual_stage3": 2500,
+      "difference": 0,
+      "exact_match": true
+    },
+    "catalog_product_count": {
+      "expected_reference": 92353,
+      "actual_stage3": 92353,
+      "difference": 0,
+      "exact_match": true
+    },
+    "active_product_count": {
+      "expected_reference": 92015,
+      "actual_stage3": 92015,
+      "difference": 0,
+      "exact_match": true
+    },
+    "zero_degree_product_count": {
+      "expected_reference": 338,
+      "actual_stage3": 338,
+      "difference": 0,
+      "exact_match": true
+    },
+    "retained_zero_dollar_rows": {
+      "expected_reference": 4451,
+      "actual_stage3": 4451,
+      "difference": 0,
+      "exact_match": true
+    },
+    "dropped_nonpositive_quantity_rows": {
+      "expected_reference": 14466,
+      "actual_stage3": 14466,
+      "difference": 0,
+      "exact_match": true
+    },
+    "catalog_valid_sub_commodity_keys": {
+      "expected_reference": 3842,
+      "actual_stage3": 3842,
+      "difference": 0,
+      "exact_match": true
+    },
+    "catalog_valid_commodity_keys": {
+      "expected_reference": 351,
+      "actual_stage3": 351,
+      "difference": 0,
+      "exact_match": true
+    }
+  },
+  "all_reference_values_matched": true,
+  "hierarchical_alternative_coverage": {
+    "total_unique_edges": 1395171,
+    "edges_where_tx_ne_basket": 0,
+    "sub_commodity": {
+      "edges_with_valid_category_key": 1392950,
+      "edges_with_missing_category_key": 2221,
+      "edges_with_ge1_alt_count": 1041520,
+      "edges_without_alt_valid_cat_count": 351430,
+      "edges_with_ge1_alt_pct_of_valid_cat": 74.77,
+      "edges_with_ge1_alt_pct_of_all_edges": 74.65,
+      "edges_without_alt_pct_of_all_edges": 25.35,
+      "hh_category_pairs_total": 626702,
+      "hh_category_pairs_with_2plus_products_pct": 43.92,
+      "hh_category_nprod_median": 1.0,
+      "hh_category_nprod_mean": 2.223
+    },
+    "commodity": {
+      "edges_with_valid_category_key": 1392950,
+      "edges_with_missing_category_key": 2221,
+      "edges_with_ge1_alt_count": 1300800,
+      "edges_without_alt_valid_cat_count": 92150,
+      "edges_with_ge1_alt_pct_of_valid_cat": 93.38,
+      "edges_with_ge1_alt_pct_of_all_edges": 93.24,
+      "edges_without_alt_pct_of_all_edges": 6.76,
+      "hh_category_pairs_total": 288296,
+      "hh_category_pairs_with_2plus_products_pct": 68.04,
+      "hh_category_nprod_median": 3.0,
+      "hh_category_nprod_mean": 4.832
+    }
+  }
+}

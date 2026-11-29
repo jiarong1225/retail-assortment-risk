@@ -1,0 +1,179 @@
+{
+  "environment": {
+    "python_version": "3.13.15",
+    "pandas_version": "3.1.1",
+    "numpy_version": "2.5.5",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "graph_summary": {
+    "household_count": 2500,
+    "catalog_product_count": 92353,
+    "active_product_count": 92015,
+    "zero_degree_product_count": 338,
+    "edge_count": 1395171,
+    "total_purchase_incidences": 2581266,
+    "total_sales_value": 8057443.8,
+    "density_active": 0.006065,
+    "density_catalog": 0.006043,
+    "sparsity_active_pct": 99.3935
+  },
+  "distributions": {
+    "household_degree": {
+      "count": 2500,
+      "mean": 558.0684,
+      "std": 434.3357,
+      "min": 4,
+      "p10": 106.0,
+      "p25": 230.0,
+      "median": 453.0,
+      "p75": 784.0,
+      "p90": 1142.1,
+      "p95": 1402.1,
+      "p99": 1968.21,
+      "max": 3144
+    },
+    "product_degree_active": {
+      "count": 92015,
+      "mean": 15.1624,
+      "std": 47.0227,
+      "min": 1,
+      "p10": 1.0,
+      "p25": 1.0,
+      "median": 2.0,
+      "p75": 10.0,
+      "p90": 37.0,
+      "p95": 69.0,
+      "p99": 192.86,
+      "max": 2069
+    },
+    "edge_weight_baskets": {
+      "count": 1395171,
+      "mean": 1.8501,
+      "std": 3.1778,
+      "min": 1,
+      "p10": 1.0,
+      "p25": 1.0,
+      "median": 1.0,
+      "p75": 2.0,
+      "p90": 3.0,
+      "p95": 5.0,
+      "p99": 13.0,
+      "max": 246
+    }
+  },
+  "invariants_verified": true,
+  "reconciliation": {
+    "graph_total_incidences_equals_sum_hh_incidences": true,
+    "graph_total_incidences_equals_sum_prod_incidences": true,
+    "graph_total_incidences_equals_cleaned_rows_on_this_dataset": true,
+    "graph_total_sales_matches_ingestion_retained_sales": true,
+    "graph_total_sales_matches_sum_hh_sales": true,
+    "graph_total_sales_matches_sum_prod_sales": true,
+    "retained_sales_difference": 6e-05
+  },
+  "reference_value_comparison": {
+    "household_count": {
+      "expected_reference": 2500,
+      "actual_stage4": 2500,
+      "difference": 0,
+      "exact_match": true
+    },
+    "catalog_product_count": {
+      "expected_reference": 92353,
+      "actual_stage4": 92353,
+      "difference": 0,
+      "exact_match": true
+    },
+    "active_product_count": {
+      "expected_reference": 92015,
+      "actual_stage4": 92015,
+      "difference": 0,
+      "exact_match": true
+    },
+    "zero_degree_product_count": {
+      "expected_reference": 338,
+      "actual_stage4": 338,
+      "difference": 0,
+      "exact_match": true
+    },
+    "cleaned_transaction_rows": {
+      "expected_reference": 2581266,
+      "actual_stage4": 2581266,
+      "difference": 0,
+      "exact_match": true
+    },
+    "edge_count": {
+      "expected_reference": 1395171,
+      "actual_stage4": 1395171,
+      "difference": 0,
+      "exact_match": true
+    },
+    "unique_cleaned_baskets": {
+      "expected_reference": 275889,
+      "actual_stage4": 275889,
+      "difference": 0,
+      "exact_match": true
+    },
+    "total_purchase_incidences": {
+      "expected_reference": 2581266,
+      "actual_stage4": 2581266,
+      "difference": 0,
+      "exact_match": true
+    },
+    "total_sales_value": {
+      "expected_reference": 8057443.8,
+      "actual_stage4": 8057443.8,
+      "difference": 0.0,
+      "exact_match": true
+    },
+    "sub_commodity_category_count": {
+      "expected_reference": 3842,
+      "actual_stage4": 3842,
+      "difference": 0,
+      "exact_match": true
+    },
+    "commodity_category_count": {
+      "expected_reference": 351,
+      "actual_stage4": 351,
+      "difference": 0,
+      "exact_match": true
+    }
+  },
+  "all_reference_values_matched": true,
+  "category_diagnostics": {
+    "sub_commodity": {
+      "valid_composite_category_keys_in_catalog": 3842,
+      "edges_with_valid_category_key": 1392950,
+      "edges_with_missing_category_key": 2221,
+      "edges_with_ge1_historical_alt": 1041520,
+      "edges_without_alt_valid_category": 351430,
+      "edges_with_ge1_alt_pct_of_valid_cat": 74.77,
+      "edges_with_ge1_alt_pct_of_all_edges": 74.65,
+      "hh_category_pairs_all_ge1_product": 626702,
+      "hh_category_pairs_with_2plus_products": 275272,
+      "hh_category_pairs_with_exactly_1_product": 351430,
+      "hh_category_pairs_2plus_pct_of_all_pairs": 43.92
+    },
+    "commodity": {
+      "valid_composite_category_keys_in_catalog": 351,
+      "edges_with_valid_category_key": 1392950,
+      "edges_with_missing_category_key": 2221,
+      "edges_with_ge1_historical_alt": 1300800,
+      "edges_without_alt_valid_category": 92150,
+      "edges_with_ge1_alt_pct_of_valid_cat": 93.38,
+      "edges_with_ge1_alt_pct_of_all_edges": 93.24,
+      "hh_category_pairs_all_ge1_product": 288296,
+      "hh_category_pairs_with_2plus_products": 196146,
+      "hh_category_pairs_with_exactly_1_product": 92150,
+      "hh_category_pairs_2plus_pct_of_all_pairs": 68.04
+    }
+  },
+  "preliminary_build_diagnostics": {
+    "note": "Preliminary single-run build diagnostics (untraced wall-clock build time; separate tracemalloc heap pass). Formal comparative benchmarks deferred to Stage 7.",
+    "ingestion_seconds": 3.182,
+    "graph_build_seconds_untraced": 10.942,
+    "invariant_audit_seconds": 8.617,
+    "graph_persistent_python_heap_mb": 331.8,
+    "graph_build_peak_python_heap_mb": 868.87
+  }
+}
