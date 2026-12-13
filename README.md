@@ -23,18 +23,76 @@ This project addresses three research questions:
 
 The empirical analysis uses **dunnhumby's *The Complete Journey*** public retail household panel dataset (two years of grocery/general-merchandise basket transactions across `2,500` frequent-shopper households).
 
-### Acquisition Instructions
-Per redistribution and repository hygiene rules, raw CSV files are **not** included in this repository (`data/` is excluded via `.gitignore`). To reproduce all empirical analyses and run the Streamlit application on real data:
-1. Obtain *The Complete Journey* dataset from dunnhumby's official public dataset portal or an authorized public archive (such as Kaggle's dunnhumby *The Complete Journey* dataset package).
-2. Extract the two unmodified CSV files into `data/raw/` with exact filenames:
-   - `data/raw/product.csv` (verified local reference: `6,429,896` bytes / `6.13 MiB`, `92,353` rows × `7` columns)
-   - `data/raw/transaction_data.csv` (verified local reference: `141,742,346` bytes / `135.18 MiB`, `2,595,732` rows × `12` columns)
+### Official Dataset Sources
+Per redistribution and repository hygiene rules, raw CSV files, downloaded `.zip` archives, and API credentials are **not** included in this repository (`data/raw/`, `data/processed/`, `*.zip`, `kaggle.json`, `.kaggle/`, `.env`, and `.streamlit/secrets.toml` are excluded via `.gitignore`).
+
+Official and verified public sources for unmodified *The Complete Journey* files:
+- **Official dunnhumby Source Files Portal:** https://www.dunnhumby.com/source-files/
+- **Verified Public Kaggle Dataset Mirror:** https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey
+
+### Automated Download & Verification (`scripts/download_data.py`)
+[`scripts/download_data.py`](scripts/download_data.py) acquires only the two required files (`product.csv`, `~1.18 MiB` compressed; `transaction_data.csv`, `~24.25 MiB` compressed) from Kaggle's official dataset download API, extracts them into `data/raw/` (refusing to overwrite existing files unless `--force` is passed), cleans up temporary archives automatically, and verifies headers, row counts, byte sizes, and SHA-256 checksums. It uses the Python standard library (with optional `requests` support when installed in `.venv`) and requires **no additional packages** beyond [`requirements.txt`](requirements.txt).
+
+**Windows (PowerShell — tested):**
+```powershell
+# Download product.csv and transaction_data.csv into data/raw/ and verify schema & checksums
+.venv\Scripts\python.exe scripts\download_data.py --strict-checksum
+
+# Verify already-downloaded local files without re-downloading
+.venv\Scripts\python.exe scripts\download_data.py --verify-only --strict-checksum
+```
+
+**macOS / Linux (bash/zsh — standard equivalent):**
+```bash
+.venv/bin/python scripts/download_data.py --strict-checksum
+.venv/bin/python scripts/download_data.py --verify-only --strict-checksum
+```
+
+### Optional Kaggle Authentication
+Public downloads from Kaggle's dataset API currently work without credentials on most networks. If Kaggle returns HTTP `401`/`403` on your network, configure your personal Kaggle API credentials using **either** option (never commit credentials into the repository):
+1. **Credential file (recommended):** Create a token in your Kaggle account settings and save `kaggle.json` at `~/.kaggle/kaggle.json` (Windows: `$env:USERPROFILE\.kaggle\kaggle.json`).
+2. **Session environment variables:**
+
+**Windows (PowerShell):**
+```powershell
+$env:KAGGLE_USERNAME = "your_kaggle_username"
+$env:KAGGLE_KEY = "your_kaggle_api_key"
+.venv\Scripts\python.exe scripts\download_data.py --strict-checksum
+```
+
+*(Alternatively, set `$env:KAGGLE_API_TOKEN = "your_bearer_token"` if using a Kaggle bearer token.)*
+
+**macOS / Linux (bash/zsh):**
+```bash
+export KAGGLE_USERNAME="your_kaggle_username"
+export KAGGLE_KEY="your_kaggle_api_key"
+.venv/bin/python scripts/download_data.py --strict-checksum
+```
+
+### Manual Download Fallback
+If automated download is unavailable (e.g., offline environment, institutional firewall, or downloading directly from dunnhumby's web form):
+1. Download the dataset archive manually from https://www.dunnhumby.com/source-files/ or https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey.
+2. Extract only the two required CSVs using `--from-zip`, **or** place them directly into `data/raw/` and run `--verify-only`:
+
+**Windows (PowerShell):**
+```powershell
+.venv\Scripts\python.exe scripts\download_data.py --from-zip "$env:USERPROFILE\Downloads\archive.zip" --strict-checksum
+```
+
+**macOS / Linux (bash/zsh):**
+```bash
+.venv/bin/python scripts/download_data.py --from-zip "$HOME/Downloads/archive.zip" --strict-checksum
+```
+
+### Expected Files, Reference Checksums, and Required Columns
+- `data/raw/product.csv` — `6,429,896` bytes (`6.13 MiB`), `92,353` rows × `7` columns, SHA-256 `7ecbcec41e0f1e5a51b43a359965cc50dc5586a2b900a378b64032750fedc949`
+- `data/raw/transaction_data.csv` — `141,742,346` bytes (`135.18 MiB`), `2,595,732` rows × `12` columns, SHA-256 `3a685c0729cef664d634486189f774518b84f53cde7cbf701a5963238692b476`
 
 Required columns:
 - `product.csv`: `PRODUCT_ID`, `DEPARTMENT`, `COMMODITY_DESC`, `SUB_COMMODITY_DESC`, `BRAND`, `CURR_SIZE_OF_PRODUCT`
 - `transaction_data.csv`: `household_key`, `BASKET_ID`, `PRODUCT_ID`, `QUANTITY`, `SALES_VALUE` (plus `DAY`, `WEEK_NO` for EDA context)
 
-*(Optional: Set the `ASSORTMENT_RISK_DATA_DIR` environment variable to point `app.py` to an alternate directory containing `product.csv` and `transaction_data.csv`. If the CSV files are missing, `app.py` displays a clear setup notice without crashing.)*
+*(Optional: Set `$env:ASSORTMENT_RISK_DATA_DIR = "C:\path\to\csv_dir"` in PowerShell — or `export ASSORTMENT_RISK_DATA_DIR="/path/to/csv_dir"` in bash/zsh — to point `app.py` to an alternate directory containing `product.csv` and `transaction_data.csv`. If the CSV files are missing, `app.py` displays a clear setup notice without crashing.)*
 
 ---
 
@@ -106,35 +164,57 @@ All scripts resolve paths relative to the repository root (`Path(__file__).resol
 ### Automated Test Suite (`pytest`)
 Configured via [`pytest.ini`](pytest.ini) (`pythonpath = src`, `testpaths = tests`). Does **not** require `data/raw/*.csv` (uses deterministic synthetic fixtures and temporary CSVs for `AppTest`):
 
+**Windows (PowerShell — tested):**
 ```powershell
-# Windows (PowerShell — tested)
 .venv\Scripts\pytest.exe -v
+```
 
-# macOS / Linux (standard equivalent)
+**macOS / Linux (bash/zsh — standard equivalent):**
+```bash
 .venv/bin/pytest -v
 ```
 
 ### Real-Dataset Validation & Supplementary Analysis Scripts (Require `data/raw/*.csv`)
+
+**Windows (PowerShell — tested):**
 ```powershell
-# Windows (PowerShell — tested; prepend PYTHONPATH=src on macOS/Linux)
-$env:PYTHONPATH='src'
-.venv\Scripts\python.exe scripts/stage1_eda.py
-.venv\Scripts\python.exe scripts/validate_ingestion.py
-.venv\Scripts\python.exe scripts/validate_graph.py
-.venv\Scripts\python.exe scripts/validate_baseline.py
-.venv\Scripts\python.exe scripts/validate_indexed.py
-.venv\Scripts\python.exe scripts/validate_app.py
-.venv\Scripts\python.exe scripts/analyze_screening_comparison.py
+$env:PYTHONPATH = 'src'
+.venv\Scripts\python.exe scripts\stage1_eda.py
+.venv\Scripts\python.exe scripts\validate_ingestion.py
+.venv\Scripts\python.exe scripts\validate_graph.py
+.venv\Scripts\python.exe scripts\validate_baseline.py
+.venv\Scripts\python.exe scripts\validate_indexed.py
+.venv\Scripts\python.exe scripts\validate_app.py
+.venv\Scripts\python.exe scripts\analyze_screening_comparison.py
+```
+
+**macOS / Linux (bash/zsh — standard equivalent):**
+```bash
+PYTHONPATH=src .venv/bin/python scripts/stage1_eda.py
+PYTHONPATH=src .venv/bin/python scripts/validate_ingestion.py
+PYTHONPATH=src .venv/bin/python scripts/validate_graph.py
+PYTHONPATH=src .venv/bin/python scripts/validate_baseline.py
+PYTHONPATH=src .venv/bin/python scripts/validate_indexed.py
+PYTHONPATH=src .venv/bin/python scripts/validate_app.py
+PYTHONPATH=src .venv/bin/python scripts/analyze_screening_comparison.py
 ```
 
 ### Reproducing Formal Stage 7 & Stage 10.2 Comparative Benchmarks
+
+**Windows (PowerShell — tested):**
 ```powershell
+$env:PYTHONPATH = 'src'
 # Stage 7 original two-method benchmark (~10–15 min across 7 experiment groups)
-$env:PYTHONPATH='src'
-.venv\Scripts\python.exe scripts/run_benchmarks.py
+.venv\Scripts\python.exe scripts\run_benchmarks.py
 
 # Stage 10.2 controlled three-method replication (Python FullScan, Vectorized Pandas, Indexed + RSS)
-.venv\Scripts\python.exe scripts/run_benchmark_replication.py
+.venv\Scripts\python.exe scripts\run_benchmark_replication.py
+```
+
+**macOS / Linux (bash/zsh — standard equivalent):**
+```bash
+PYTHONPATH=src .venv/bin/python scripts/run_benchmarks.py
+PYTHONPATH=src .venv/bin/python scripts/run_benchmark_replication.py
 ```
 Outputs: [`reports/benchmark_results.csv`](reports/benchmark_results.csv) (`212` rows, preserved unchanged), [`reports/benchmark_summary.json`](reports/benchmark_summary.json), [`reports/benchmark_replication_results.csv`](reports/benchmark_replication_results.csv) (`144` rows), [`reports/benchmark_replication_summary.json`](reports/benchmark_replication_summary.json), [`reports/benchmark_replication.md`](reports/benchmark_replication.md), and diagnostic figures in `reports/figures/`.
 
@@ -165,7 +245,7 @@ retail-assortment-risk/
 │   ├── screening.py                # O(|E|+|P| log |P|) ProductScreener & unbuffered counting
 │   └── ui_helpers.py               # Pure-Python UI view-models, ID parsing, & Mode A–D helpers
 ├── tests/                          # Automated pytest suite (10 test modules, 114 tests)
-├── scripts/                        # Reproducible EDA, validation, comparison, & benchmark scripts
+├── scripts/                        # Reproducible data acquisition, EDA, validation, & benchmark scripts
 └── reports/                        # EDA profile, findings, benchmarks, audit, & resolution matrix
 ```
 

@@ -222,9 +222,11 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Local datasets
+# Local datasets and downloaded archives
 data/raw/
 data/processed/
+data/*.zip
+*.zip
 
 # Course materials
 references/final_project_spec.pdf
@@ -237,6 +239,8 @@ __pycache__/
 # Credentials and secrets
 .streamlit/secrets.toml
 .env
+kaggle.json
+.kaggle/
 
 # Temporary logs
 *.log
